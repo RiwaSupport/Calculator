@@ -642,6 +642,133 @@ body::after{
   #sim_frame{height:80vh!important;min-height:480px!important}
   .login-card{padding:32px 22px}
 }
+
+/* ── Line Scan designer (Module 06) ── */
+.lz-verdict{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}
+.lz-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;font-family:var(--sans);font-size:12.5px;font-weight:600;border:1px solid var(--border2);background:rgba(0,0,0,.22);color:var(--text2)}
+.lz-pill.pass{color:var(--green);border-color:rgba(52,211,153,.4)}.lz-pill.warn{color:var(--amber);border-color:rgba(251,191,36,.4)}.lz-pill.fail{color:var(--red);border-color:rgba(248,113,113,.45)}
+button.lz-pill{cursor:pointer}button.lz-pill:hover{background:rgba(255,255,255,.06)}
+.lz-twin{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px;align-items:start}
+.lz-chips{margin-left:auto;display:flex;gap:6px;align-self:center}.lz-chips .sensor-chip{white-space:nowrap}
+.lz-lab{margin-top:14px}
+.lz-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:4px 0 14px}
+.lz-tile{position:relative;background:rgba(0,0,0,.22);border:1px solid var(--border);border-radius:12px;padding:12px 8px;text-align:center}
+.lz-tile small{display:block;font-size:12px;color:var(--text3);line-height:1.3}
+.lz-tile b{display:block;font-size:19px;font-weight:650;color:var(--text);font-variant-numeric:tabular-nums;font-stretch:112%;margin:5px 0 3px}
+.lz-tile.hot{background:rgba(251,191,36,.09);border-color:rgba(251,191,36,.45)}.lz-tile.hot b,.lz-tile.hot small{color:var(--amber)}
+.lz-sl{display:grid;grid-template-columns:104px minmax(0,1fr) 82px;gap:14px;align-items:center;margin:9px 0;font-size:13px;color:var(--text2)}
+.lz-sl input{width:100%;accent-color:#6EF0C2;cursor:pointer}
+.lz-sl input[type=number]{cursor:text;background:rgba(0,0,0,.28);border:1px solid var(--border);border-radius:9px;color:var(--text);font-family:var(--mono);font-size:15px;font-weight:650;padding:7px 8px;text-align:right;outline:none}
+.lz-sl input[type=number]:focus{border-color:rgba(110,240,194,.5);box-shadow:0 0 0 3px var(--cyan-dim)}
+.lz-state{font-size:13px;color:var(--text2);margin:8px 0 2px;line-height:1.5}.lz-state.own{color:var(--amber)}
+@media(max-width:1200px){.lz-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.lz-btns{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}.lz-btns .calc-btn{margin:0}
+.lz-cmp{display:flex;gap:56px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px}
+.lz-cmp figure{margin:0;text-align:center}
+.lz-cmp figcaption{font-size:13.5px;font-weight:600;color:var(--text);margin-bottom:10px}
+.lz-cmp canvas{display:block;margin:0 auto;border-radius:4px}
+.lz-cmp small{display:block;font-size:12px;color:var(--text2);margin-top:8px;line-height:1.55}.lz-cmp small b{color:var(--text);font-weight:600}.lz-cmp{align-items:flex-start}
+#lz_code_in{grid-template-columns:minmax(0,360px);justify-content:center;margin-top:16px}
+#lz_mvs_in{grid-template-columns:repeat(3,minmax(0,1fr));margin:10px 0 14px}
+@media(max-width:760px){#lz_mvs_in{grid-template-columns:minmax(0,1fr)}}
+.lz-grp{margin-bottom:6px}
+.lz-grp>.sub-h{margin:16px 0 10px}
+.lz-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lz-step{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));border:1px solid var(--border);border-radius:14px;padding:15px 16px 15px 60px;scroll-margin-top:16px}
+.lz-step .n{position:absolute;left:15px;top:15px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--text2);border:1px solid var(--border2);font-variant-numeric:tabular-nums}
+.lz-step.pass .n{color:var(--green);border-color:rgba(52,211,153,.55)}.lz-step.warn .n{color:var(--amber);border-color:rgba(251,191,36,.55)}.lz-step.fail .n{color:var(--red);border-color:rgba(248,113,113,.6)}
+.lz-step h3{font-size:14px;font-weight:600;color:var(--text);margin:0 0 7px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.lz-step .v{font-size:25px;font-weight:650;font-variant-numeric:tabular-nums;font-stretch:112%;color:var(--text);line-height:1.1}
+.lz-step .v small{font-size:12.5px;color:var(--text3);font-weight:500;margin-left:7px;font-stretch:100%}
+.lz-step .c{font-family:var(--mono);font-size:11.5px;color:var(--text3);margin-top:7px;line-height:1.55}
+.lz-step .t{font-size:12.8px;color:var(--text2);margin-top:8px;line-height:1.55}
+.lz-step.flash{animation:lzFlash 1.2s ease}
+@keyframes lzFlash{0%,40%{box-shadow:0 0 0 2px rgba(110,240,194,.7)}100%{box-shadow:0 0 0 2px rgba(110,240,194,0)}}
+
+/* ── 3D model in every page header (one shared WebGL stage, moved between pages) ── */
+.mh{position:relative}
+.hero-host{position:absolute;right:0;top:-10px;width:min(310px,34%);height:186px;overflow:visible;border-radius:18px;
+  background:radial-gradient(ellipse at 50% 62%,rgba(110,240,194,.08),rgba(185,140,255,.04) 45%,transparent 68%)}
+.has3d .mh.has-hero{padding-right:min(330px,36%);min-height:182px}
+
+/* ── page change: a scan line sweeps down and the page is revealed line by line ── */
+.module.active{animation:scanIn .6s cubic-bezier(.3,.6,.25,1)}
+@keyframes scanIn{from{clip-path:inset(0 0 calc(100% - 24px) 0);opacity:.35}to{clip-path:inset(0 0 calc(100% - 105vh) 0);opacity:1}}
+#scanbar{position:sticky;top:0;height:0;z-index:6;pointer-events:none}
+#scanbar i{position:absolute;left:0;right:0;top:-24px;height:2px;opacity:0;background:linear-gradient(90deg,transparent,#6EF0C2 18%,#7FD3FF 50%,#B98CFF 82%,transparent);box-shadow:0 0 22px 3px rgba(110,240,194,.45)}
+#scanbar.go i{animation:scanBar .6s cubic-bezier(.3,.6,.25,1)}
+@keyframes scanBar{0%{transform:translateY(24px);opacity:1}80%{opacity:1}100%{transform:translateY(105vh);opacity:0}}
+
+/* ── pointer light: card edges catch the cursor like a coated lens edge ── */
+.viewbox{position:relative}
+.rcard::after,.lz-step::after,.viewbox::after,.lz-tile::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(110,240,194,.7),rgba(127,211,255,.3) 38%,transparent 68%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.rcard:hover::after,.lz-step:hover::after,.viewbox:hover::after,.lz-tile:hover::after{opacity:1}
+
+@media(prefers-reduced-motion:reduce){.module.active{animation:none}#scanbar{display:none}}
+@media(max-width:1250px){.lz-twin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.lz-steps{grid-template-columns:minmax(0,1fr)}.lz-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero-host{position:relative;top:0;width:100%;height:160px!important;margin-top:10px}.has3d .mh.has-hero{padding-right:0;min-height:0}.lz-cmp{gap:24px}.lz-sl{grid-template-columns:86px minmax(0,1fr) 70px;gap:10px}.lz-chips{margin-left:0}.rig-head{flex-wrap:wrap}}
+
+/* ── Line Scan slides ── */
+.lz-nav{display:flex;align-items:center;gap:10px;margin:0 0 20px}
+.lz-dots{display:flex;gap:6px;flex-wrap:wrap;flex:1;padding:6px;background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:999px}
+.lz-dot{min-width:32px;height:32px;padding:0 8px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--text2);font-family:var(--sans);font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;cursor:pointer;position:relative;transition:background .15s,color .15s}
+.lz-dot.wide{padding:0 14px}
+.lz-dot:hover{background:rgba(255,255,255,.07);color:var(--text)}
+.lz-dot.pass{color:var(--green)}.lz-dot.warn{color:var(--amber)}.lz-dot.fail{color:var(--red)}
+.lz-dot.on{background:rgba(110,240,194,.14);border-color:rgba(110,240,194,.45);color:var(--text)}
+.lz-dot.warn.on{background:rgba(251,191,36,.13);border-color:rgba(251,191,36,.5)}.lz-dot.fail.on{background:rgba(248,113,113,.13);border-color:rgba(248,113,113,.55)}
+.lz-arrow{width:40px;height:40px;flex:0 0 auto;border-radius:50%;border:1px solid var(--border2);background:rgba(0,0,0,.25);color:var(--text);font-size:22px;line-height:1;cursor:pointer;font-family:var(--sans)}
+.lz-arrow:hover{border-color:var(--cyan);color:var(--cyan)}
+.lz-slide{display:none}
+.lz-slide.on{display:block}
+.lz-slide.from-r{animation:lzInR .38s cubic-bezier(.2,.7,.2,1)}.lz-slide.from-l{animation:lzInL .38s cubic-bezier(.2,.7,.2,1)}
+@keyframes lzInR{from{opacity:0;transform:translateX(46px)}to{opacity:1;transform:none}}
+@keyframes lzInL{from{opacity:0;transform:translateX(-46px)}to{opacity:1;transform:none}}
+.lz-head{display:flex;align-items:center;gap:16px;margin:0 0 18px}
+.lz-num{width:54px;height:54px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:700;font-stretch:112%;color:#0C1712;background:var(--accent-grad)}
+.lz-head small{font-size:12.5px;color:var(--text3)}
+.lz-head h2{font-size:24px;font-weight:650;font-stretch:118%;color:var(--text);margin:2px 0 0;line-height:1.15}
+.lz-calc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.lz-calc .formula{margin-top:0}
+.lz-step.big{padding:18px 20px}
+.lz-step.big .v{font-size:38px}
+.lz-step.big .c{font-size:12.5px;margin-top:10px}.lz-step.big .t{font-size:13.5px;margin-top:10px}
+.lz-extra:empty{display:none}.lz-extra{margin-top:16px}.lz-extra .lz-lab{margin-top:0}
+.lz-foot{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}.lz-foot .calc-btn{margin:0}
+.lz-sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lz-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;gap:12px;align-items:center;text-align:left;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:rgba(0,0,0,.2);color:var(--text);font-family:var(--sans);cursor:pointer;transition:border-color .15s,background .15s}
+.lz-row:hover{border-color:var(--border2);background:rgba(255,255,255,.04)}
+.lz-row .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;border:1px solid var(--border2);color:var(--text2);font-variant-numeric:tabular-nums}
+.lz-row.pass .n{color:var(--green);border-color:rgba(52,211,153,.5)}.lz-row.warn .n{color:var(--amber);border-color:rgba(251,191,36,.5)}.lz-row.fail .n{color:var(--red);border-color:rgba(248,113,113,.55)}
+.lz-row .tt{font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lz-row .vv{font-size:15px;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}.lz-row .vv small{font-size:11.5px;color:var(--text3);font-weight:500}
+/* the wheel rolls exactly one turn along the amber length */
+.lz-roll{animation:lzRoll 4.5s ease-in-out infinite alternate}
+.lz-spin{transform-box:fill-box;transform-origin:center;animation:lzSpin 4.5s ease-in-out infinite alternate}
+.lz-trail{animation:lzTrail 4.5s ease-in-out infinite alternate}
+@keyframes lzRoll{from{transform:translateX(0)}to{transform:translateX(var(--c))}}
+@keyframes lzSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes lzTrail{from{stroke-dashoffset:var(--c)}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.lz-roll,.lz-spin,.lz-trail,.lz-slide.from-r,.lz-slide.from-l{animation:none}}
+@media(max-width:1100px){.lz-calc,.lz-sum{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.lz-dots{flex-wrap:nowrap;overflow-x:auto;border-radius:16px;scrollbar-width:none}.lz-dot{flex:0 0 auto}.lz-arrow{display:none}.lz-head h2{font-size:20px}.lz-num{width:44px;height:44px;font-size:18px}.lz-row .vv small{display:none}}
+
+/* click-to-open explanations */
+.lz-help{margin-top:6px;font-size:12.5px}
+.lz-help summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;color:var(--accent2);font-weight:500;user-select:none}
+.lz-help summary::-webkit-details-marker{display:none}
+.lz-help summary::before{content:'?';width:17px;height:17px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;border:1px solid currentColor}
+.lz-help summary:hover{color:var(--cyan)}
+.lz-help[open] summary::before{content:'×';font-size:13px}
+.lz-help>div{margin-top:8px;padding:11px 13px;border-radius:10px;background:rgba(127,211,255,.07);border:1px solid rgba(127,211,255,.2);color:var(--text2);line-height:1.6;font-size:12.8px;animation:fadeIn .2s ease}
+.lz-help>div b{color:var(--text)}
+.lz-help.step{margin:-6px 0 16px;font-size:13px}.lz-help.step>div{font-size:13.5px;max-width:78ch}
+.lz-gloss{columns:2;column-gap:28px;max-width:none!important}.lz-gloss p{margin:0 0 9px;break-inside:avoid}
+@media(max-width:900px){.lz-gloss{columns:1}}
+@media(max-width:760px){.lv-fmt-row{grid-template-columns:1fr 1fr!important}.lv-fmt-row>div:last-child{grid-column:1/-1}.lv-fmt-row select#lv_ar{width:100%}.tc-scroll{overflow-x:auto}.tc-scroll svg{min-width:620px}}
 </style>
 </head>
 <body>
@@ -669,7 +796,7 @@ body::after{
       <div class="login-error" id="login-error">⚠ Incorrect password. Please try again.</div>
     </div>
     <button class="login-btn" onclick="doLogin()">Unlock Calculator →</button>
-    <div class="login-footer">🔒 Access is password-protected · Riwa Robotics<br> </div>
+    <div class="login-footer">🔒 Access is password-protected · Riwa Robotics<br>Made by Yash Eknath Butkar</div>
   </div>
 </div>
 
@@ -714,6 +841,7 @@ body::after{
 
 <!-- MAIN PANEL -->
 <main class="main">
+<div id="scanbar"><i></i></div>
 
 <!-- M1: APP SETUP -->
 <div id="m1" class="module active">
@@ -829,7 +957,7 @@ body::after{
       <span class="sensor-chip" onclick="lvSelectSensor('4/3',this)">4/3"</span>
       <span class="sensor-chip" onclick="lvSelectSensor('35mm',this)">35mm</span>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end">
+    <div class="lv-fmt-row" style="display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end">
       <div class="field"><label>Optical Format numerator</label><div class="iur"><input type="number" id="lv_sfmt_n" placeholder="1" step="0.1" value="1" oninput="lvCalcSensor()"><select style="pointer-events:none;opacity:0;width:0;padding:0;border:none"></select></div></div>
       <div class="field"><label>Denominator (e.g. 2.9 for 1/2.9")</label><div class="iur"><input type="number" id="lv_sfmt_d" placeholder="2.9" step="0.1" value="2.9" oninput="lvCalcSensor()"><select style="pointer-events:none;opacity:0;width:0;padding:0;border:none"></select></div></div>
       <div>
@@ -891,6 +1019,7 @@ body::after{
   </div>
 
   <button class="calc-btn" onclick="lvSolve()">Calculate →</button>
+  <div class="hint" style="margin-top:10px;max-width:760px">This page uses the simple rule: focal length = sensor width × working distance ÷ FOV. It is accurate when the working distance is much bigger than the focal length. The Lens calculator tab uses the thin-lens formula, so its focal length comes out shorter by the factor (1 + magnification), a few percent at normal working distances.</div>
 
   <div id="lv_result" style="display:none;margin-top:22px">
     <!-- Diagram SVG -->
@@ -1049,34 +1178,59 @@ body::after{
 <!-- M6: LINE SCAN -->
 <div id="m6" class="module">
   <div class="mh">
-    <div class="mh-eye">Module 06 — Web / Continuous Inspection</div>
-    <h1 class="mh-title">Line Scan Camera Calculator</h1>
-    <p class="mh-desc">For continuous web, film, fabric, or strip inspection. Line scan cameras capture one line at a time as the material moves.</p>
+    <div class="mh-eye">Module 06 — Line scan and encoder</div>
+    <h1 class="mh-title">Line Scan Designer</h1>
+    <p class="mh-desc">Every calculation a line scan job needs, one per slide, in design order. The lens sets the pixel size across the belt; the encoder and the camera's frequency converter set it along the belt. It starts from a 4K camera on a 26 m/min belt. Change a number on any slide and the rig, the image and every result follow.</p>
   </div>
-  <div class="formula">
-    <div class="f-lbl">Formulae</div>
-    <div class="f-line">Pixel Size on Object = <span>Web Width ÷ Camera Pixels</span></div>
-    <div class="f-line">Line Rate = <span>Transport Speed ÷ Pixel Size on Object</span> → lines/sec</div>
-    <div class="f-line">Required Pixels = <span>(Web Width ÷ Defect Size) × PPD</span></div>
-    <div class="f-line">Encoder PPR = <span>1 ÷ Pixel Size on Object</span> → pulses/mm</div>
-  </div>
-  <div class="igrid c3">
-    <div class="field"><label>Web / Object Width</label><div class="iur"><input type="number" id="ls_w" placeholder="500" oninput="calcLS()"><select id="ls_w_u" onchange="calcLS()"><option value="mm">mm</option><option value="cm">cm</option><option value="m">m</option><option value="inch">inch</option></select></div></div>
-    <div class="field"><label>Transport Speed</label><div class="iur"><input type="number" id="ls_spd" placeholder="1000" oninput="calcLS()"><select id="ls_spd_u" onchange="calcLS()"><option value="mm/s">mm/s</option><option value="mm/min">mm/min</option><option value="m/s">m/s</option><option value="m/min">m/min</option></select></div></div>
-    <div class="field"><label>Smallest Defect Size</label><div class="iur"><input type="number" id="ls_def" placeholder="0.1" step="0.01" oninput="calcLS()"><select id="ls_def_u" onchange="calcLS()"><option value="mm">mm</option><option value="um">µm</option></select></div></div>
-    <div class="field"><label>Camera Line Pixels</label><div class="uw"><input type="number" id="ls_px" placeholder="4096" oninput="calcLS()"><span class="u">px</span></div><div class="hint">Common: 2048, 4096, 8192</div></div>
-    <div class="field"><label>Pixels per Defect</label>
-      <div class="ppd-wrap">
-        <div class="ppd-top"><span class="ppd-label">PPD</span><span class="ppd-val" id="ls_ppd_val">5</span></div>
-        <input type="range" class="ppd-slider" id="ls_ppd" min="1" max="30" value="5" oninput="ppdUpdate('ls_ppd','ls_ppd_val');calcLS()">
-        <div class="ppd-marks"><span>1</span><span>10</span><span>20</span><span>30</span></div>
+
+  <div class="lz-nav"><button class="lz-arrow" onclick="lzSlide(LZ.slide - 1)" aria-label="Previous slide">‹</button><div class="lz-dots" id="lz_dots"></div><button class="lz-arrow" onclick="lzSlide(LZ.slide + 1)" aria-label="Next slide">›</button></div>
+  <div id="lz_slides">
+  <section class="lz-slide on" id="lz_sl0">
+  <div class="lz-verdict" id="lz_verdict"></div>
+
+  <div class="lz-twin">
+    <div class="viewbox">
+      <div class="rig-head"><b>Live rig</b><span id="lz_slowtxt"></span>
+        <span class="lz-chips"><span class="sensor-chip sel" id="lz_c_auto" onclick="lzSpeed('auto')">Slow motion</span><span class="sensor-chip" id="lz_c_real" onclick="lzSpeed('real')">Real time</span><span class="sensor-chip" id="lz_c_pause" onclick="lzSpeed('pause')">Pause</span></span>
       </div>
+      <div id="lz_3d" class="gl-host gl-only" style="height:440px"></div>
+      <div class="no3d dsim-note">The 3D rig needs WebGL. The image monitor and all 15 checks work without it.</div>
+    </div>
+    <div class="viewbox">
+      <div class="rig-head"><b>Camera image</b><span>Zoomed crop, built line by line</span></div>
+      <canvas id="lz_mon" style="width:100%;height:230px;display:block;border-radius:10px;background:#07090c"></canvas>
+      <div class="rgrid" id="lz_key" style="margin-top:12px"></div>
     </div>
   </div>
-  <button class="calc-btn" onclick="calcLS()">Calculate Line Scan</button>
-  <div id="ls_res" style="display:none">
-    <div class="rgrid" id="ls_cards"></div>
-    <div class="alert" id="ls_alert"></div>
+
+  <div class="sub-h" style="font-size:15px;margin-top:26px">All 15 results. Open a row to see how it is calculated.</div>
+  <div class="lz-sum" id="lz_sum"></div>
+  <details class="lz-help step" style="margin-top:22px"><summary>Line scan terms explained</summary><div class="lz-gloss"><p><b>Line scan camera.</b> A camera with a single row of pixels. It takes one thin line at a time; the moving belt supplies the second direction, and the lines are stacked into an image.</p><p><b>Encoder.</b> A sensor on a wheel that rides on the belt. It sends pulses as the belt moves, so the camera knows how far the belt has travelled, not just how much time has passed.</p><p><b>Pulse and tick.</b> A pulse is one on/off cycle on one encoder wire. A tick is one count the camera makes from those pulses. With ×4 counting there are 4 ticks in every pulse.</p><p><b>Line rate.</b> How many lines the camera takes each second. Faster belt or smaller pixels need a higher line rate.</p><p><b>Line period.</b> The time between two lines: 1 ÷ line rate. The exposure has to fit inside it.</p><p><b>Ticks per line.</b> How many encoder ticks pass between two camera lines. Set right, each line is exactly one pixel of belt travel.</p><p><b>PreDivider, Multiplier, PostDivider.</b> The three numbers in the camera's frequency converter. Ticks per line = PreDivider × PostDivider ÷ Multiplier. Dividers make lines further apart, the multiplier makes them closer.</p><p><b>Pixel size on the object.</b> How much of the real part one pixel covers. Across the belt the lens sets it; along the belt the encoder and converter set it. Both should be equal.</p><p><b>Magnification.</b> How much the lens shrinks the object onto the sensor: sensor pixel size ÷ pixel size on the object.</p><p><b>Working distance.</b> The distance from the front of the lens to the belt.</p><p><b>Image circle.</b> The size of the sharp image a lens makes. It has to be at least as long as the sensor line, or the ends go dark.</p><p><b>Exposure.</b> How long the sensor collects light for each line.</p><p><b>Motion blur.</b> How far the object moves during one exposure. Keep it at or under half a pixel for grading.</p><p><b>Frame and frame height.</b> A frame is one finished image. Frame height is how many lines go into it.</p><p><b>Trigger.</b> The signal from the object sensor that tells the camera to start a new frame.</p><p><b>Trigger delay.</b> How many lines the camera waits after the trigger, because the sensor sits ahead of the camera line.</p><p><b>Trigger jitter.</b> The small variation in where the image starts, caused by the sensor's response time.</p><p><b>Bandwidth.</b> How much image data per second goes from the camera to the PC.</p><p><b>Aspect ratio.</b> Whether a square object comes out square in the image. If not, the ticks per line are wrong.</p><p><b>Jitter (of lines).</b> Uneven spacing between lines. A large multiplier in the converter makes it worse.</p></div></details>
+  </section>
+  </div>
+
+  <div class="viewbox lz-lab" id="lz_lab">
+    <div class="rig-head"><b>Try the setting</b><span>Turns encoder ticks into camera lines. Type the three numbers from MVS, or move the sliders, and watch the code stretch or squash.</span></div>
+    <div class="lz-tiles" id="lz_tiles"></div>
+    <select id="lz_auto" hidden aria-hidden="true" tabindex="-1"><option value="1">calculated</option><option value="0">own</option></select>
+    <div class="lz-sl"><label for="lz_pre">PreDivider</label><input type="range" id="lz_pre" min="1" max="256" step="1" value="41"><input type="number" data-k="pre" min="1" max="256" step="1" inputmode="numeric" aria-label="PreDivider, typed"></div>
+    <div class="lz-sl"><label for="lz_mul">Multiplier</label><input type="range" id="lz_mul" min="1" max="32" step="1" value="2"><input type="number" data-k="mul" min="1" max="32" step="1" inputmode="numeric" aria-label="Multiplier, typed"></div>
+    <div class="lz-sl"><label for="lz_post">PostDivider</label><input type="range" id="lz_post" min="1" max="64" step="1" value="1"><input type="number" data-k="post" min="1" max="64" step="1" inputmode="numeric" aria-label="PostDivider, typed"></div>
+    <details class="lz-help" style="margin:4px 0 2px"><summary>What do PreDivider, Multiplier and PostDivider mean?</summary><div>They are the three numbers in the camera's frequency converter, which turns encoder ticks into line triggers.<br><b>Ticks per line = PreDivider × PostDivider ÷ Multiplier.</b><br>A bigger divider puts the lines further apart, so the image gets shorter along the belt. A bigger multiplier puts them closer together, so the image gets taller. Use the smallest multiplier that works: multiplying adds uneven spacing between lines. "Calculated setting" picks the numbers that make the pixels square.<br><b>Code too tall?</b> Increase PreDivider, or decrease Multiplier. <b>Code too short?</b> Do the opposite.</div></details>
+    <div class="lz-btns"><button class="calc-btn ghost" id="lz_b_solved" onclick="lzUseSolved()"></button><button class="calc-btn ghost" id="lz_b_prev" onclick="lzUsePrev()"></button></div>
+    <div class="lz-state" id="lz_state"></div>
+    <div class="dsim-note" id="lz_strip_top"></div>
+    <svg id="lz_strip" viewBox="0 0 800 56" style="width:100%;height:auto;display:block;margin:6px 0"></svg>
+    <div class="dsim-note" id="lz_strip_cap"></div>
+    <div class="igrid" id="lz_code_in"></div>
+    <div class="lz-cmp">
+      <figure><figcaption>Real code</figcaption><canvas id="lz_real"></canvas><small id="lz_real_c"></small></figure>
+      <figure><figcaption>What the camera makes</figcaption><canvas id="lz_made"></canvas><small id="lz_made_c"></small></figure>
+    </div>
+    <div class="rgrid" id="lz_lab_cards"></div>
+    <div class="rig-head" style="margin-top:18px"><b>Check it against MVS</b><span>The first three cards are what MVS should show. Type what MVS really shows in these boxes and the page checks it for you.</span></div>
+    <div class="igrid" id="lz_mvs_in"></div>
+    <div class="rgrid" id="lz_mvs"></div>
   </div>
 </div>
 
@@ -1190,10 +1344,10 @@ body::after{
     <div class="exp-title">📐 Why is 1/2" not actually 12.7mm wide?</div>
     <div class="exp-body">
       The optical format notation (1/2", 2/3", 1") comes from old vacuum tube camera technology and is <strong>not the actual diagonal size</strong>. The "1-inch" format is actually ~16mm diagonal, not 25.4mm. This is a historical convention that manufacturers still use today.<br><br>
-      The actual sensor dimensions are calculated from the optical format using a fixed conversion factor. The sensor is typically 4:3 or 16:9 aspect ratio within that format.
+      Standard formats use the real sensor size from camera datasheets. Any other value is estimated with the 16 mm per inch rule. The sensor is typically 4:3 or 16:9 aspect ratio within that format.
       <div class="exp-cards">
         <div class="exp-card"><div class="exp-card-lbl">1/4"</div><div class="exp-card-val">3.2×2.4mm</div><div class="exp-card-sub">Small, mobile/embedded cameras</div></div>
-        <div class="exp-card"><div class="exp-card-lbl">1/2.9"</div><div class="exp-card-val">4.0×3.0mm</div><div class="exp-card-sub">Entry industrial cameras</div></div>
+        <div class="exp-card"><div class="exp-card-lbl">1/2.9"</div><div class="exp-card-val">4.97×3.73mm</div><div class="exp-card-sub">Entry industrial cameras</div></div>
         <div class="exp-card"><div class="exp-card-lbl">1/2"</div><div class="exp-card-val">6.4×4.8mm</div><div class="exp-card-sub">Common industrial</div></div>
         <div class="exp-card"><div class="exp-card-lbl">2/3"</div><div class="exp-card-val">8.8×6.6mm</div><div class="exp-card-sub">Standard industrial</div></div>
         <div class="exp-card"><div class="exp-card-lbl">1"</div><div class="exp-card-val">12.8×9.6mm</div><div class="exp-card-sub">Large format industrial</div></div>
@@ -1734,7 +1888,7 @@ body::after{
 
   <div class="viewbox" style="margin-top:18px">
     <div class="sub-h" style="margin-top:0">Telecentric imaging: parallel rays, same size at any distance</div>
-    <svg id="tc_svg" viewBox="0 0 900 260" style="width:100%;height:auto;display:block"></svg>
+    <div class="tc-scroll"><svg id="tc_svg" viewBox="0 0 900 260" style="width:100%;height:auto;display:block"></svg></div>
   </div>
 
   <div class="sub-h">Standard telecentric magnifications with this camera</div>
@@ -1808,7 +1962,7 @@ function toRateMBs(v, u) {
   if (u === 'Mbps') return v / 8;
   return v;
 }
-function getV(id) { return parseFloat(document.getElementById(id).value) || null; }
+function getV(id) { const v = parseFloat(document.getElementById(id).value); return v > 0 ? v : null; }   // sizes, speeds and counts: zero or negative counts as empty
 function getU(id) { const el = document.getElementById(id); return el ? el.value : null; }
 
 // ── PPD SLIDER ──
@@ -1833,10 +1987,23 @@ function ppdUpdate(sliderId, valId) {
 });
 
 // ── NAVIGATION ──
+// Page-change effects: back to the top, scan-line sweep, and the page's 3D model.
+function navFx(id) {
+  document.querySelector('.main').scrollTop = 0;
+  if (matchMedia('(max-width:760px)').matches) window.scrollTo(0, 0);
+  const sb = document.getElementById('scanbar'); if (sb) { sb.classList.remove('go'); void sb.offsetWidth; sb.classList.add('go'); }
+  if (window.MV3D && MV3D.hero) { MV3D.hero(id); if (id === 'm6') MV3D.lineRig(); }
+  if (id === 'm6') lzCalc();
+}
+document.addEventListener('pointermove', e => {
+  const c = e.target.closest && e.target.closest('.rcard,.lz-step,.viewbox,.lz-tile'); if (!c) return;
+  const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+}, { passive: true });
 function nav(id) {
   document.querySelectorAll('.main > .module').forEach(el => el.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   document.querySelector('.app').classList.toggle('wide', WIDE_MODULES.has(id));
+  navFx(id);
   if (id === 'm13') simLoad();
   if (id === 'm16') requestAnimationFrame(ml3dDraw);
   if (id === 'm4') requestAnimationFrame(() => { if (!getV('d_f')) dofSimSet(); else dofDraw(); });
@@ -1864,7 +2031,7 @@ Object.entries(GROUPS).forEach(([g, G]) => G.tabs.forEach(([id]) => {
 function updatePanel() {
   const sv = (id, val, unit='') => {
     const el = document.getElementById(id); if (!el) return;
-    el.textContent = (val !== null && !isNaN(val)) ? val + unit : '—';
+    el.textContent = (val !== null && val !== '') ? val + unit : '—';
   };
   sv('sp_pso', G.pso ? (G.pso*1000).toFixed(2) : null, ' µm');
   sv('sp_nx', G.nx ? Math.ceil(G.nx).toLocaleString() : null, ' px');
@@ -1876,6 +2043,12 @@ function updatePanel() {
   sv('sp_blur', G.blur ? (G.blur*1000).toFixed(2) : null, ' µm');
   sv('sp_fps', G.fps ? Math.ceil(G.fps) : null, ' fps');
   sv('sp_bw', G.bw ? G.bw.toFixed(1) : null, ' MB/s');
+  // Engineering Workflow: each step shows its value once that page has been calculated
+  const wn = (v, d) => (+v.toFixed(d)).toLocaleString(), wm = (id, u) => toMM(getV(id), getU(u)), wfw = wm('r_fw', 'r_fw_u'), wfh = wm('r_fh', 'r_fh_u'), wdf = wm('r_def', 'r_def_u'), wsw = wm('lv_sw', 'lv_sw_u'), wsh = wm('lv_sh', 'lv_sh_u');
+  [wfw ? wn(wfw, 1) + (wfh ? ' × ' + wn(wfh, 1) : '') + ' mm' : '', wdf ? wn(wdf, 3) + ' mm' : '', G.pso ? wn(G.pso * 1000, 1) + ' µm/px' : '',
+   G.nx ? wn(Math.ceil(G.nx), 0) + (G.ny ? ' × ' + wn(Math.ceil(G.ny), 0) : '') + ' px' : '', G.fl && wsw ? wn(wsw, 2) + (wsh ? ' × ' + wn(wsh, 2) : '') + ' mm' : '',
+   G.fl ? wn(G.fl, 1) + ' mm' : '', G.mag ? wn(G.mag, 4) + '×' : '', G.dof ? wn(G.dof, 1) + ' mm' : '', G.blur ? wn(G.blur * 1000, 1) + ' µm' : '', G.fps ? Math.ceil(G.fps) + ' fps' : '',
+   G.light || '', G.bw ? wn(G.bw, 1) + ' MB/s' : '', G.st || ''].forEach((v, i) => { const a = document.getElementById('wfv' + i), b = document.getElementById('wfd' + i); if (!a) return; a.textContent = v || '—'; a.classList.toggle('live', !!v); b.classList.toggle('done', !!v); });
   if (G.pso) {
     const pso_um = G.pso * 1000;
     document.getElementById('gPSO').textContent = pso_um.toFixed(1);
@@ -1885,7 +2058,16 @@ function updatePanel() {
 }
 
 // ── RESULT CARD ──
+// A Calculate button that could not run says so instead of doing nothing.
+// mytail: one generic message, because each calculator just returns early without naming the empty box. Upgrade path: per-field messages inside each calc function.
+var CALC_OK = false, CALC_MSG = '';
+const calcBtn = e => { const b = e.target.closest && e.target.closest('button.calc-btn[onclick]'); return b && /^(calc\w+|lvSolve)\(/.test(b.getAttribute('onclick')) ? b : null; };
+document.addEventListener('click', e => { if (calcBtn(e)) { CALC_OK = false; CALC_MSG = ''; } }, true);   // capture: before the button's own handler
+document.addEventListener('click', e => { const b = calcBtn(e); if (!b) return;                            // bubble: straight after it
+  let n = b.nextElementSibling; if (!n || !n.classList.contains('calc-miss')) { n = document.createElement('div'); n.className = 'alert warn calc-miss'; n.style.marginTop = '12px'; b.after(n); }
+  n.textContent = CALC_MSG || 'Nothing to calculate yet. Fill in the empty boxes above with numbers above zero, then press the button again.'; n.style.display = CALC_OK ? 'none' : 'block'; });
 function rc(label, val, unit, note='', cls='', vcls='') {
+  CALC_OK = true;
   return `<div class="rcard ${cls}"><div class="rcard-lbl">${label}</div><div class="rcard-val ${vcls}">${val}</div><div class="rcard-unit">${unit}</div>${note?`<div class="rcard-note">${note}</div>`:''}</div>`;
 }
 function alert_(id, cls, html) { const el=document.getElementById(id); el.className='alert '+cls; el.innerHTML=html; el.style.display='block'; }
@@ -1906,10 +2088,16 @@ function syncDown() {
   // sync motion
   if (spd_raw) { document.getElementById('mb_spd').value = spd_raw; document.getElementById('mb_spd_u').value = spd_u; }
   if (fh) { document.getElementById('mb_fovh').value = fh; document.getElementById('mb_fovh_u').value='mm'; }
-  // sync ls
-  if (fw) { document.getElementById('ls_w').value = fw; document.getElementById('ls_w_u').value='mm'; }
-  if (spd_raw) { document.getElementById('ls_spd').value = spd_raw; document.getElementById('ls_spd_u').value = spd_u; }
-  if (def) { document.getElementById('ls_def').value = def; document.getElementById('ls_def_u').value='mm'; }
+  // sync line scan designer
+  if (fw) document.getElementById('lz_fov').value = fw;
+  if (spd_raw) { document.getElementById('lz_speed').value = +toMMs(spd_raw, spd_u).toFixed(3); document.getElementById('lz_speed_u').value = 'mm/s'; }
+  if (def) document.getElementById('lz_feat').value = def;
+  // sync layout planner
+  if (fw) { document.getElementById('ml_w').value = fw; document.getElementById('ml_w_u').value = 'mm'; }
+  if (fh) { document.getElementById('ml_h').value = fh; document.getElementById('ml_h_u').value = 'mm'; }
+  if (wd) { document.getElementById('ml_wd').value = wd; document.getElementById('ml_wd_u').value = 'mm'; }
+  if (def) { document.getElementById('ml_def').value = def; if (!document.getElementById('ml_acc').value) document.getElementById('ml_mode').value = 'defect'; }
+  if (fw || fh || wd || def) mlCalc();
   // sync multi-camera array module
   if (fw) { document.getElementById('mc_fw').value = fw; document.getElementById('mc_fw_u').value='mm'; }
   if (fh) { document.getElementById('mc_fh').value = fh; document.getElementById('mc_fh_u').value='mm'; }
@@ -1925,7 +2113,7 @@ function calcApp() {
   const fh = toMM(getV('a_fh'), getU('a_fh_u'));
   const def = toMM(getV('a_def'), getU('a_def_u'));
   const ppd = parseInt(document.getElementById('a_ppd').value);
-  if (!fw || !def) { alert('Enter FOV Width and Defect Size to continue.'); return; }
+  if (!fw || !def) { CALC_MSG = 'Enter FOV Width and Smallest Defect Size to continue.'; return; }
   const nx = Math.ceil((fw/def)*ppd);
   const ny = fh ? Math.ceil((fh/def)*ppd) : null;
   const mp = ny ? (nx*ny/1e6) : null;
@@ -1994,15 +2182,24 @@ function calcRes() {
 const STD_LENS = [6,8,12,16,25,35,50,75,100,135];
 function nearLens(f){ return STD_LENS.reduce((b,l)=>Math.abs(l-f)<Math.abs(b-f)?l:b,STD_LENS[0]); }
 
+const FORMATS = [
+  ['1/4"', 3.2, 2.4], ['1/3"', 4.8, 3.6], ['1/2.9"', 4.97, 3.73], ['1/2.7"', 5.37, 4.04], ['1/2.5"', 5.76, 4.29],
+  ['1/2.3"', 6.17, 4.55], ['1/2"', 6.4, 4.8], ['1/1.8"', 7.18, 5.32], ['1/1.7"', 7.6, 5.7], ['2/3"', 8.8, 6.6],
+  ['1/1.2"', 11.25, 7.03], ['1/1.1"', 11.3, 8.24], ['1"', 12.8, 9.6], ['1.1"', 14.1, 10.3], ['1.2"', 14.6, 12.6],
+  ['4/3"', 17.3, 13.0], ['APS-C', 23.6, 15.7], ['35mm FF', 36, 24],
+].map(([n, w, h]) => ({ n, w, h, d: Math.hypot(w, h) }));
+// Real sensor size for a standard optical format (datasheet values). Anything else is estimated with the 16 mm per inch rule.
+function optFmt(num, den, ar) {
+  const r = num / den, val = n => n === '35mm FF' ? 35 / 25.4 : n.includes('/') ? n.replace('"', '').split('/').reduce((a, b) => a / b) : parseFloat(n);
+  const hit = FORMATS.find(f => Math.abs(val(f.n) / r - 1) < 0.005), [aw, ah] = ar.split('/').map(Number), k = Math.hypot(aw, ah), d = hit ? hit.d : r * 16;
+  return hit && ar === '4/3' ? { w: hit.w, h: hit.h, d, name: hit.n } : { w: d * aw / k, h: d * ah / k, d, name: hit ? hit.n : null };
+}
 const LV_FMT = {'1/4':[1,4],'1/3':[1,3],'1/2.9':[1,2.9],'1/2.7':[1,2.7],'1/2.5':[1,2.5],'1/2':[1,2],'1/1.8':[1,1.8],'1/1.7':[1,1.7],'2/3':[2,3],'1':[1,1],'4/3':[4,3],'35mm':[35,25.4]};
 function lvCalcSensor(){
   const n=parseFloat(document.getElementById('lv_sfmt_n').value)||1;
   const d=parseFloat(document.getElementById('lv_sfmt_d').value)||2.9;
   const ar=document.getElementById('lv_ar').value;
-  const diag=(n/d)*16;
-  const [arW,arH]=ar.split('/').map(Number);
-  const arD=Math.sqrt(arW*arW+arH*arH);
-  const sw=(diag*arW/arD), sh=(diag*arH/arD);
+  const o=optFmt(n,d,ar), diag=o.d, sw=o.w, sh=o.h;
   document.getElementById('lv_sw').value=sw.toFixed(3);
   document.getElementById('lv_sh').value=sh.toFixed(3);
   document.getElementById('lv_sw_u').value='mm';
@@ -2239,6 +2436,7 @@ function calcMotion() {
 
   // Motion blur from given exposure
   const blur = exp_s ? spd_mms * exp_s : null; // mm
+  G.blur = blur;
   const blurRatio = (blur!==null && pso_mm) ? blur/pso_mm : null;
 
   // Max allowed exposure to keep blur < 1 pixel
@@ -2280,32 +2478,6 @@ function calcMotion() {
 }
 
 // ── MODULE 6: LINE SCAN ──
-function calcLS() {
-  const w = toMM(getV('ls_w'), getU('ls_w_u'));
-  const spd_raw = getV('ls_spd'); const spd_u = getU('ls_spd_u');
-  const spd_mms = toMMs(spd_raw, spd_u);
-  const def = toMM(getV('ls_def'), getU('ls_def_u'));
-  const px = getV('ls_px');
-  const ppd = parseInt(document.getElementById('ls_ppd').value);
-  if (!w || !spd_mms) return;
-  const pso = px ? w/px : null; // mm/px
-  const lr = pso ? spd_mms/pso : null;
-  const reqPx = def && ppd ? Math.ceil((w/def)*ppd) : null;
-  const enc = pso ? Math.round(1/pso) : null;
-  let cards = '';
-  if (pso) cards += rc('Pixel Size on Object', (pso*1000).toFixed(2), 'µm/px','','hi','cy');
-  if (lr) { const lcls=lr>140000?'fail':lr>70000?'warn':'ok'; cards += rc('Line Rate', Math.ceil(lr).toLocaleString(),'lines/sec',lr>140000?'⚠ Exceeds most cameras':'✓ Achievable',lcls,lr>140000?'rd':lr>70000?'am':'gn'); }
-  if (reqPx) { const rcls = px&&reqPx>px?'warn':'ok'; cards += rc('Required Pixels', reqPx.toLocaleString(),'px',px&&reqPx>px?`⚠ Camera (${px}px) insufficient`:`Camera (${px}px) sufficient`,rcls,px&&reqPx>px?'am':'gn'); }
-  if (enc) cards += rc('Encoder PPR', enc,'pulses/mm','For pixel-accurate motion sync');
-  document.getElementById('ls_cards').innerHTML = cards;
-  if (lr) {
-    if (lr>140000) alert_('ls_alert','fail',`<strong>⚠</strong> Line rate ${Math.ceil(lr).toLocaleString()} Hz exceeds most cameras. Reduce speed or increase pixel size.`);
-    else if (lr>70000) alert_('ls_alert','warn',`<strong>Note:</strong> Line rate ${Math.ceil(lr).toLocaleString()} Hz — select high-speed line scan class camera.`);
-    else alert_('ls_alert','pass',`<strong>✓</strong> Line rate ${Math.ceil(lr).toLocaleString()} Hz is within standard range.`);
-  }
-  document.getElementById('ls_res').style.display='block';
-}
-
 // ── MODULE 7: LIGHTING ──
 const LDB = {
   matte:{scratch:[{t:'Low-Angle Dark Field',g:'5–20° grazing',r:'Scratches scatter light; appear bright on dark bg',c:'High'},{t:'Directional Side Light',g:'45° single side',r:'Shadow reveals surface texture breaks',c:'Med'}],barcode:[{t:'Diffuse Ring Light',g:'45° overhead',r:'Even illumination on matte, avoids hot spots',c:'High'}],hole:[{t:'Backlight',g:'Transmitted',r:'Hole silhouette clearly visible',c:'High'}],edge:[{t:'Telecentric Backlight',g:'Transmitted',r:'Eliminates parallax for accurate edge measurement',c:'High'}],contamination:[{t:'Dome Light',g:'Hemispherical',r:'Uniform diffuse reveals color/texture anomalies',c:'High'}],color:[{t:'Dome Light',g:'Hemispherical',r:'Consistent illumination for color comparison',c:'High'}]},
@@ -2329,6 +2501,7 @@ function calcLight() {
   ).join('');
   document.getElementById('lw_note').innerHTML='<strong>Note:</strong> Always test with your actual sample. Lighting is application-specific — these are engineering starting points.';
   document.getElementById('lw_res').style.display='block';
+  G.light = recs[0].t; updatePanel();
 }
 
 // ── MODULE 8: COLOR CONTRAST ──
@@ -2444,6 +2617,7 @@ function calcStorage() {
   cards += rc('Recommended Media', media,'','');
   document.getElementById('st_cards').innerHTML = cards;
   document.getElementById('st_res').style.display='block';
+  G.st = gb > 1024 ? tb.toFixed(2) + ' TB' : gb.toFixed(1) + ' GB'; updatePanel();
 }
 
 // ── MODULE 11: SENSOR CONVERTER ──
@@ -2454,24 +2628,18 @@ function calcSensor() {
   const rw = getV('sc_rw'), rh = getV('sc_rh');
   const ar = document.getElementById('sc_ar').value;
   if (!num || !den) return;
-  const fmt = num / den; // e.g. 1/2.9 = 0.3448
-  // Actual diagonal formula: diag_mm = fmt_inch × 16
-  const diag = fmt * 16; // mm (empirical industry standard)
-  const [arW, arH] = ar.split('/').map(Number);
-  const arDiag = Math.sqrt(arW*arW + arH*arH);
-  const sw = diag * arW / arDiag;
-  const sh = diag * arH / arDiag;
+  const o = optFmt(num, den, ar), diag = o.d, sw = o.w, sh = o.h;
   const area = sw * sh;
   const pixPitch_w = rw ? (sw/rw*1000) : null; // µm
   const pixPitch_h = rh ? (sh/rh*1000) : null;
   let cards = rc('Sensor Width', sw.toFixed(2),'mm','Physical dimension','hi','cy');
   cards += rc('Sensor Height', sh.toFixed(2),'mm','Physical dimension','hi','cy');
-  cards += rc('Diagonal', diag.toFixed(2),'mm','Actual sensor diagonal');
+  cards += rc('Diagonal', diag.toFixed(2),'mm', o.name ? 'Standard format: datasheet size' : 'Estimate: 16 mm per inch rule');
   cards += rc('Sensor Area', area.toFixed(2),'mm²','Determines light-gathering ability');
   if (pixPitch_w) cards += rc('Pixel Pitch (H)', pixPitch_w.toFixed(2),'µm',`From ${rw}px across ${sw.toFixed(2)}mm`,'ok','gn');
   if (pixPitch_h) cards += rc('Pixel Pitch (V)', pixPitch_h.toFixed(2),'µm',`From ${rh}px across ${sh.toFixed(2)}mm`);
   document.getElementById('sc_cards').innerHTML = cards;
-  document.getElementById('sc_note').innerHTML=`<strong>Format 1/${den}"</strong> → Actual sensor: <strong>${sw.toFixed(2)}mm × ${sh.toFixed(2)}mm</strong> (${ar.replace('/',':')} aspect ratio). Use these values in the Lens calculator as Sensor Width/Height. ${pixPitch_w?`Pixel pitch: <strong>${pixPitch_w.toFixed(2)}µm</strong> — use in DOF calculator.`:''}`;
+  document.getElementById('sc_note').innerHTML=`<strong>Format ${o.name || num + '/' + den + '"'}</strong> → Actual sensor: <strong>${sw.toFixed(2)}mm × ${sh.toFixed(2)}mm</strong> (${ar.replace('/',':')} aspect ratio). Use these values in the Lens calculator as Sensor Width/Height. ${pixPitch_w?`Pixel pitch: <strong>${pixPitch_w.toFixed(2)}µm</strong> — use in DOF calculator.`:''}`;
   document.getElementById('sc_res').style.display='block';
   // auto-fill lens module (hidden compat + new lv_ fields)
   document.getElementById('l_sw').value = sw.toFixed(3);
@@ -2501,6 +2669,7 @@ function selectSensor(fmt, chipEl) {
 function mcDrawDiagram(N, totalFW, perCamFW, fh, overlapFrac) {
   const svg = document.getElementById('mc_svg');
   if (!svg) return;
+  if (!(N <= 200)) { svg.innerHTML = '<text x="300" y="84" text-anchor="middle" fill="#8b95a5" font-size="13">' + (+N).toLocaleString() + ' cameras: too many to draw</text>'; return; }
   const W=600, H=160, marginX=30, lineY=120, camY=30;
   const usableW = W - marginX*2;
   const px = (x) => marginX + (x/totalFW)*usableW;
@@ -2596,6 +2765,7 @@ function setMC(mode) {
   document.getElementById('mcb_manual').classList.toggle('active', mode==='manual');
   document.getElementById('mc_auto_panel').style.display = mode==='auto' ? '' : 'none';
   document.getElementById('mc_manual_panel').style.display = mode==='manual' ? '' : 'none';
+  if (mode === 'manual') document.getElementById('mc_res').style.display = 'none';
 }
 
 function mnSetLens(mm) {
@@ -2846,7 +3016,7 @@ function dofDraw() {
   const cv = document.getElementById('ds_view'), W = Math.max(320, cv.clientWidth || 600), cols = W < 760 ? 4 : 7, rows = Math.ceil(7 / cols);
   const tw = W / cols, th = tw + 34, dpr = window.devicePixelRatio || 1;
   cv.width = W * dpr; cv.height = th * rows * dpr; cv.style.height = th * rows + 'px';
-  const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, th * rows);
+  const g = cv.getContext('2d', { willReadFrequently: true }); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, th * rows);
   const mag = d => P.f / (d - P.f);
   const zoom = (tw * 0.55) / ((dsCode.n + 2) * feat * mag(P.s) / P.pxmm); // screen px per sensor px
   const off = document.createElement('canvas'); off.width = off.height = Math.ceil(tw);
@@ -2958,6 +3128,475 @@ function tcDraw(cam, m, fw, fh) {
   document.getElementById('tc_svg').innerHTML = s;
 }
 
+
+// ── MODULE 6: LINE SCAN DESIGNER ──
+// One consistent model for a line scan + encoder job:
+//   across the belt, the pixel size comes from the lens      (I.px, mm per pixel)
+//   along the belt, it comes from encoder + frequency converter (M.lp = ticks per line × mm per tick)
+// Everything "per line" (line rate, blur, frame time, delay) uses M.lp; everything "per pixel" uses I.px.
+const LZ_PPF = { det: 3, dec: 3, grade: 5, meas: 10 };
+const LZ_BPP = { mono8: 1, mono12: 2, rgb8: 3 };
+const LZ_IC = { c: 17.6, m42: 43, f: 43.3, m72: 82 };                     // lens image circle, mm
+const LZ_IF = { gige: 115, g25: 290, g5: 580, g10: 1150, usb3: 380, cxp12: 1200 }; // usable MB/s, approximate
+// Plain-language explanations, shown only when "What does this mean?" is opened.
+const LZ_HELP = {
+  lz_feat: 'The smallest thing the camera has to show clearly: one square of a QR code, one bar of a barcode, or the smallest defect you must catch. Measure it on the real part, in mm.',
+  lz_purpose: 'How many pixels have to land on that smallest thing. Finding a defect or reading a code needs about 3. Grading print quality to ISO 15415 needs 5 per module. Measuring needs about 10 across the tolerance. More pixels give sharper detail, but you see a smaller area or need a bigger camera.',
+  lz_px: 'How much of the real object one camera pixel covers, across the belt. 0.1025 mm/px means each pixel sees about a tenth of a millimetre. To find it, put a ruler under the camera: millimetres you can see ÷ pixels across.',
+  lz_fov: 'The width the camera has to see across the belt, edge to edge. Add a little margin for parts that wander sideways.',
+  lz_n: 'How many pixels the camera has in its single line. A "4K" line scan camera has 4096.',
+  lz_width: 'The part of the line you actually use, set as Width (ROI) in the camera software. Fewer pixels means less data to send.',
+  lz_pitch: 'The size of one pixel on the sensor chip itself, from the camera datasheet. This is not the pixel size on the object: the lens scales one into the other.',
+  lz_f: 'The number printed on the lens, in mm. A longer focal length means the camera sits further from the belt for the same view.',
+  lz_mount: 'The thread that joins the lens to the camera. It matters because a long line sensor needs a lens that throws a big enough image (the image circle). C-mount lenses are too small for most 4K line sensors.',
+  lz_dia: 'The distance straight across the measuring wheel that rides on the belt. Measure it with a caliper.',
+  lz_wheel: 'How far the belt moves when the wheel turns exactly once. It is π (3.1416) × the wheel diameter.',
+  lz_ppr: 'Pulses per revolution: how many on/off pulses the encoder sends on one wire for one full turn of the wheel. It is printed on the encoder label.',
+  lz_quad: 'An encoder has two signal wires, A and B. Each sends the PPR number of pulses per turn, and B is a quarter step behind A. Every pulse has two edges: where it switches on and where it switches off.<br><b>×1</b> counts one edge of A per pulse. <b>×2</b> counts both edges of A. <b>×4</b> counts every edge of A and B.<br>Same encoder, but ×4 reads it four times finer, so it is the normal choice. It has to match the counting mode set in the camera.<svg id="lz_quad_svg" viewBox="0 0 340 150" style="width:100%;max-width:420px;height:auto;display:block;margin-top:10px"></svg>',
+  lz_speed: 'How fast the belt moves.',
+  lz_fmt: 'How each pixel is stored. Mono8 is grey, one byte per pixel. Colour (RGB8) is three bytes per pixel and makes the camera\'s top line rate much lower.',
+  lz_maxlr: 'The most lines per second the camera can take in that pixel format. It is in the camera datasheet.',
+  lz_mvs_tlr: 'In MVS: Feature Tree → Frequency Converter Control → Trigger Line Rate (Hz). It is greyed out because it is read-only. It is the number of encoder ticks per second coming into the converter, and it moves while the belt runs. At ×4 it is four times the pulses per second on one encoder wire.',
+  lz_ct_mm: 'A test you can do with the belt stopped. In MVS open Encoder Control and press Encoder Counter Reset. Then push the belt, or roll the wheel, this far by hand against a ruler.',
+  lz_ct_n: 'What Encoder Counter shows after the push. The counter goes back to 0 when it passes Encoder Counter Max, so keep the push short. A ruler push is only good to about 1 mm, so this test tells you the counting mode (×1, ×2 or ×4), not the exact wheel size.',
+  lz_code: 'The size of one code on the part, or of a test square. It is only used to draw the rig and the previews.',
+  lz_fin: 'The fastest encoder signal the camera\'s input can follow. Leave it empty if you do not know it.',
+  lz_fout: 'The fastest signal the encoder itself can send on one wire. Leave it empty if you do not know it.',
+  lz_exp: 'How long the sensor collects light for each line. Longer is brighter, but the belt moves further during it, which blurs the image.',
+  lz_ovh: 'A short gap the camera needs between two lines to read the sensor out. The camera software shows the max line rate at your exposure: overhead = 1 ÷ that rate − exposure.',
+  lz_grey: 'How bright the bright parts of your image are now, on a scale from 0 (black) to 255 (white). Read it from the pixel value or histogram in the camera software.',
+  lz_greyt: 'How bright you want those parts. Around 180 to 220 is typical: bright, but not washed out.',
+  lz_spacing: 'The distance from the front of one object to the front of the next, along the belt.',
+  lz_h: 'How many lines the camera collects into one image after each trigger. In the camera software this is Height.',
+  lz_sdist: 'How far the trigger sensor sits before the line the camera sees, along the belt.',
+  lz_sresp: 'How long the sensor takes to switch after the object reaches it. It is in the sensor datasheet.',
+  lz_if: 'The cable and connection type between camera and PC. It sets how much image data per second can get through.',
+  lz_tool: 'How long your vision software takes to finish one image.',
+  lz_ma: 'Run a real square (or a ruler grid) under the camera, then measure its height in the image, in pixels. Height is the direction the belt moves.',
+  lz_mc: 'The width of the same square in the image, in pixels. If height and width match, the pixels are square.',
+};
+const LZ_STEP_HELP = [
+  'How small each pixel has to be on the object, so that the smallest thing you care about is covered by enough pixels to see, read or measure it.',
+  'Whether the camera has enough pixels to cover the full width of the belt at that pixel size.',
+  'How much the lens shrinks the object onto the sensor, how far the camera sits from the belt, and whether the lens covers the whole sensor line.',
+  'How far the belt moves for each count that comes from the encoder. This is the ruler the camera uses to know when to take the next line.',
+  'How many lines per second the camera has to take so that each line is exactly one pixel of belt travel.',
+  'The encoder sends ticks, but the camera needs one trigger for each pixel of travel. The converter divides and multiplies the ticks to get that. If it is wrong, the image comes out stretched or squashed.',
+  'How fast the encoder signal is at your belt speed, to check that neither the camera input nor the encoder is pushed past its limit.',
+  'How long the exposure may be, and how far the object moves while the sensor is collecting light. That movement is motion blur.',
+  'The fastest the belt can run before the camera cannot keep up and starts dropping lines.',
+  'How much more light you need to bring the image up to the brightness you want.',
+  'Whether one image is finished before the next object arrives. If not, the camera ignores the next trigger and misses that object.',
+  'How many lines the camera should wait after the sensor fires, so the image starts just as the object reaches the camera line.',
+  'How much image data per second goes down the cable, and whether the connection can carry it.',
+  'Whether your software finishes one image before the next one arrives.',
+  'A test on a real image that the pixels are square: a square object should come out as wide as it is tall.',
+];
+function lzQuadSvg() {
+  const el = document.getElementById('lz_quad_svg'); if (!el) return;
+  const P = 50, x0 = 50, wave = (y, sh) => { let d = `M${x0} ${y + 18}`; for (let k = 0; k < 4; k++) { const a = x0 + sh + k * P; d += ` H${a} V${y} H${a + P / 2} V${y + 18}`; } return d + ` H${x0 + 4 * P + 10}`; };
+  const marks = (y, xs, c) => xs.map(x => `<circle cx="${x}" cy="${y}" r="3.2" fill="${c}"/>`).join('');
+  const A = [], B = []; for (let k = 0; k < 4; k++) { A.push(x0 + 8 + k * P, x0 + 8 + k * P + P / 2); B.push(x0 + 8 + P / 4 + k * P, x0 + 8 + P / 4 + k * P + P / 2); }
+  const t = (x, y, s, c = '#A3AEBD') => `<text x="${x}" y="${y}" fill="${c}" font-size="12" font-family="Archivo,DM Sans,sans-serif">${s}</text>`;
+  el.innerHTML = t(8, 26, 'Wire A') + t(8, 58, 'Wire B') + `<path d="${wave(10, 8)}" fill="none" stroke="#6EF0C2" stroke-width="2"/><path d="${wave(42, 8 + P / 4)}" fill="none" stroke="#7FD3FF" stroke-width="2"/>`
+    + t(8, 92, '×1') + marks(88, A.filter((_, i) => i % 2 === 0), '#fbbf24') + t(x0 + 4 * P + 18, 92, '1 per pulse', '#A3AEBD')
+    + t(8, 114, '×2') + marks(110, A, '#fbbf24') + t(x0 + 4 * P + 18, 114, '2 per pulse', '#A3AEBD')
+    + t(8, 136, '×4') + marks(132, A.concat(B), '#fbbf24') + t(x0 + 4 * P + 18, 136, '4 per pulse', '#A3AEBD');
+}
+
+// One slide per calculation: title, the formulas, and the inputs that calculation introduces.
+const LZ_STEPS = [
+  { t: 'Pixel size needed', f: [['Pixel size', 'smallest feature ÷ pixels per feature']], fields: [
+    ['lz_feat', 'Smallest feature to see', 0.25, 'mm', 'One QR module, one bar or one defect'],
+    ['lz_purpose', 'What you do with it', 'grade', { sel: [['det', 'Detect a defect (3 px)'], ['dec', 'Decode a 2D code (3 px per module)'], ['grade', 'Grade a code, ISO 15415 (5 px per module)'], ['meas', 'Measure or gauge (10 px per tolerance)']] }],
+    ['lz_px', 'Pixel size you run at', 0.1025, 'mm/px', 'Across the belt, on the object. Measure it with a ruler in the image.']] },
+  { t: 'Field of view and pixels', f: [['FOV', 'pixels across × pixel size'], ['Pixels needed', 'FOV needed ÷ pixel size']], fields: [
+    ['lz_fov', 'Width to cover across the belt', 250, 'mm'],
+    ['lz_n', 'Sensor pixels', 4096, 'px', 'Common: 2048, 4096, 8192'],
+    ['lz_width', 'Image width used', 2496, 'px', 'The Width (ROI) set in the camera']] },
+  { t: 'Lens: magnification and working distance', f: [['Sensor length', 'pixels × sensor pixel size'], ['Magnification m', 'sensor pixel ÷ object pixel  (= sensor length ÷ FOV)'], ['Working distance', 'f × (1 + 1/m)  (thin-lens estimate)']], fields: [
+    ['lz_pitch', 'Sensor pixel size', 7, 'µm'],
+    ['lz_f', 'Lens focal length', 55, 'mm'],
+    ['lz_mount', 'Lens mount', 'm42', { sel: [['c', 'C-mount (image circle about 17.6 mm)'], ['m42', 'M42 (about 43 mm)'], ['f', 'F-mount (about 43 mm)'], ['m72', 'M72 (about 82 mm)']] }]] },
+  { t: 'Encoder resolution', f: [['Wheel circumference', 'π × wheel diameter'], ['mm per pulse', 'circumference ÷ PPR'], ['mm per tick', 'mm per pulse ÷ 4  (×4 counting)']], fields: [
+    ['lz_dia', 'Wheel diameter', 63.662, 'mm', 'By hand this is easily 1 to 2% off. If the datasheet gives the circumference, type that instead.', "lzWheel('d')"],
+    ['lz_wheel', 'Wheel circumference', 200, 'mm', 'Belt travel in one turn = π × diameter. Or type it and the diameter fills in.', "lzWheel('c')"],
+    ['lz_ppr', 'Encoder pulses per turn (PPR)', 10000, 'PPR'],
+    ['lz_quad', 'Counting', '4', { sel: [['4', '×4 (every edge of A and B)'], ['2', '×2'], ['1', '×1']] }]] },
+  { t: 'Line rate', f: [['Speed (mm/s)', 'm/min × 1000 ÷ 60'], ['Line rate', 'speed ÷ pixel size']], fields: [
+    ['lz_speed', 'Belt speed', 26, { u: [['m/min', 'm/min'], ['mm/s', 'mm/s'], ['m/s', 'm/s']] }],
+    ['lz_fmt', 'Pixel format', 'mono8', { sel: [['mono8', 'Mono8 (1 byte per pixel)'], ['mono12', 'Mono10 / Mono12 (2 bytes)'], ['rgb8', 'RGB8 (3 bytes)']] }],
+    ['lz_maxlr', 'Camera max line rate in that format', 28000, 'Hz', 'From the datasheet. It drops a lot in colour formats.']] },
+  { t: 'Frequency converter', f: [['Ticks per line', 'target pixel ÷ mm per tick'], ['Ticks per line', 'PreDivider × PostDivider ÷ Multiplier']], fields: [
+    ['lz_code', 'Code or test square size', 6.15, 'mm', 'Changes the two pictures below and the code on the rig. It does not change the converter setting: that follows the pixel size, not the code size.'],
+    ['lz_mvs_tlr', 'MVS check: Trigger Line Rate', '', 'Hz', 'Optional. Read it in MVS while the belt runs.'],
+    ['lz_ct_mm', 'Counter test: belt pushed by hand', 40, 'mm', 'Reset the Encoder Counter first. The "Encoder Counter after" card below follows this number.'],
+    ['lz_ct_n', 'Counter test: Encoder Counter reads', '', 'counts', 'Optional. What MVS shows after the push.']] },
+  { t: 'Encoder signal frequency', f: [['Encoder frequency', 'speed ÷ mm per tick']], u: 'Uses the belt speed from step 5 and the tick size from step 4.', fields: [
+    ['lz_fin', 'Camera max encoder input', '', 'kHz', 'Optional. From the camera datasheet.'],
+    ['lz_fout', 'Encoder max output frequency', '', 'kHz', 'Optional. Per channel, from the encoder datasheet.']] },
+  { t: 'Exposure and motion blur', f: [['Line period', '1 ÷ line rate'], ['Max exposure', 'line period − camera overhead'], ['Motion blur', 'speed × exposure  (÷ pixel size → pixels)']], fields: [
+    ['lz_exp', 'Exposure time', 90, 'µs'],
+    ['lz_ovh', 'Camera overhead per line', 2.5, 'µs', 'Readout gap. Max line rate at your exposure is 1 ÷ (exposure + overhead).']] },
+  { t: 'Maximum belt speed', f: [['Max speed', 'camera max line rate (at your exposure) × pixel size']], u: 'Uses the exposure from step 8 and the camera max line rate from step 5. Design with 20 to 30% margin above the real belt speed.', fields: [] },
+  { t: 'Light budget', f: [['Brightness', '∝ light intensity × exposure ÷ (f-number)²']], u: 'Half the exposure needs 2× the light. Going from f/4 to f/8 needs 4× the light.', fields: [
+    ['lz_grey', 'Image brightness now', 30, '0–255', 'Mean grey level of the bright areas'],
+    ['lz_greyt', 'Brightness you want', 200, '0–255']] },
+  { t: 'Frame height and frame time', f: [['Object pitch (lines)', 'object spacing ÷ pixel size'], ['Frame time', 'Height ÷ line rate'], ['Trigger interval', 'object spacing ÷ speed']], u: 'Rule: frame time must be shorter than the trigger interval, or the next trigger is ignored.', fields: [
+    ['lz_spacing', 'Object spacing along the belt', 26.7, 'mm', 'Leading edge to leading edge'],
+    ['lz_h', 'Frame height', 240, 'lines']] },
+  { t: 'Sensor position and trigger delay', f: [['Delay (lines)', 'sensor-to-line distance ÷ pixel size'], ['Trigger jitter (mm)', 'speed × sensor response time']], fields: [
+    ['lz_sdist', 'Sensor to camera line', 50, 'mm'],
+    ['lz_sresp', 'Sensor response time', 0.5, 'ms']] },
+  { t: 'Bandwidth', f: [['Data rate (MB/s)', 'width × line rate × bytes per pixel ÷ 1,000,000']], u: 'Uses the image width from step 2 and the pixel format from step 5.', fields: [
+    ['lz_if', 'Camera interface', 'gige', { sel: [['gige', 'GigE (about 115 MB/s)'], ['g25', '2.5GigE (about 290 MB/s)'], ['g5', '5GigE (about 580 MB/s)'], ['g10', '10GigE (about 1,150 MB/s)'], ['usb3', 'USB3 (about 380 MB/s)'], ['cxp12', 'CoaXPress CXP-12 (about 1,200 MB/s)']] }]] },
+  { t: 'Processing time', f: [['Time available per image', '1 ÷ frame rate']], u: 'Frame rate is the belt speed ÷ object spacing from step 11.', fields: [
+    ['lz_tool', 'Processing time per image', 350, 'ms', 'How long your vision tool takes']] },
+  { t: 'Final check: aspect ratio', f: [['Aspect error (%)', '(pixels along belt ÷ pixels across − 1) × 100']], u: 'Run a square object or a ruler grid through. Target within 1% for grading or measurement.', fields: [
+    ['lz_ma', 'Square measures, along the belt', '', 'px'],
+    ['lz_mc', 'Square measures, across the belt', '', 'px']] },
+];
+const LZ = { m: null, rev: 0, u: 0, slide: 0, st: [], mode: 'auto', slow: 0.1, auto: true, prev: { pre: 113, mul: 6, post: 1 } };
+window.LZ = LZ;
+
+function lzInit() {
+  const opts = (o, val) => o.map(([v, l]) => `<option value="${v}"${String(v) === String(val) ? ' selected' : ''}>${l}</option>`).join('');
+  const field = ([id, label, val, unit, hint, fn]) => {
+    let body;
+    if (unit && unit.sel) body = `<select id="${id}" onchange="lzCalc()">${opts(unit.sel, val)}</select>`;
+    else body = `<div class="iur"><input type="number" id="${id}" step="any" value="${val}" oninput="${fn || 'lzCalc()'}">` + (unit && unit.u ? `<select id="${id}_u" onchange="lzCalc()">${opts(unit.u)}</select>` : `<select style="pointer-events:none" tabindex="-1" aria-hidden="true"><option>${unit}</option></select>`) + '</div>';
+    return `<div class="field"><label for="${id}">${label}</label>${body}${hint ? `<div class="hint">${hint}</div>` : ''}${LZ_HELP[id] ? `<details class="lz-help"><summary>What does this mean?</summary><div>${LZ_HELP[id]}</div></details>` : ''}</div>`;
+  };
+  const name = i => i === 0 ? 'Overview' : `${i}. ${LZ_STEPS[i - 1].t.replace(/:.*$/, '')}`;
+  document.getElementById('lz_slides').insertAdjacentHTML('beforeend', LZ_STEPS.map((st, k) => { const i = k + 1; return `<section class="lz-slide" id="lz_sl${i}">
+    <div class="lz-head"><span class="lz-num">${i}</span><div><small>Step ${i} of ${LZ_STEPS.length}</small><h2>${st.t}</h2></div></div>
+    <details class="lz-help step"><summary>What does this step mean?</summary><div>${LZ_STEP_HELP[k]}</div></details>
+    <div class="lz-calc"><div>
+      <div class="formula"><div class="f-lbl">How to calculate it</div>${st.f.map(([a, b]) => `<div class="f-line">${a} = <span>${b}</span></div>`).join('')}</div>
+      ${st.fields.length ? `<div class="igrid">${st.fields.map(field).join('')}</div>` : ''}${st.u ? `<div class="dsim-note">${st.u}</div>` : ''}
+    </div><div><div id="lz_s${i}"></div>${i === 4 ? '<div class="viewbox" style="margin-top:12px"><svg id="lz_wheel_svg" viewBox="0 0 460 190" style="width:100%;height:auto;display:block"></svg></div>' : ''}</div></div>
+    <div class="lz-extra" id="lz_x${i}"></div>
+    <div class="lz-foot"><button class="calc-btn ghost" onclick="lzSlide(${i - 1})">‹ ${name(i - 1)}</button><button class="calc-btn ghost" onclick="lzSlide(${i === LZ_STEPS.length ? 0 : i + 1})">${name(i === LZ_STEPS.length ? 0 : i + 1)} ›</button></div>
+  </section>`; }).join(''));
+  document.getElementById('lz_x6').appendChild(document.getElementById('lz_lab'));
+  // each box sits next to the thing it changes
+  [['lz_code', 'lz_code_in'], ['lz_mvs_tlr', 'lz_mvs_in'], ['lz_ct_mm', 'lz_mvs_in'], ['lz_ct_n', 'lz_mvs_in']].forEach(([f, to]) => document.getElementById(to).appendChild(document.getElementById(f).closest('.field')));
+  document.querySelector('#lz_sl6 .lz-calc .igrid').remove();
+  lzQuadSvg();
+  if (typeof fitAllUnitSelects === 'function') fitAllUnitSelects();
+  document.getElementById('lz_auto').addEventListener('change', e => { LZ.auto = e.target.value !== '0'; });   // saved session coming back
+  ['pre', 'mul', 'post'].forEach(k => {
+    const r = document.getElementById('lz_' + k), b = lzBox(k);
+    r.addEventListener('input', e => { if (e.isTrusted) lzAuto(false); lzCalc(); });
+    b.addEventListener('input', () => { const v = Math.round(+b.value); if (!(v >= +r.min && v <= +r.max)) return; r.value = v; lzAuto(false); lzCalc(); });
+    b.addEventListener('blur', () => { b.value = r.value; });
+  });
+  document.addEventListener('keydown', e => {
+    if (!document.getElementById('m6').classList.contains('active') || /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'ArrowRight') lzSlide(LZ.slide + 1); else if (e.key === 'ArrowLeft') lzSlide(LZ.slide - 1);
+  });
+  let last = 0;
+  (function loop(ts) {
+    requestAnimationFrame(loop);
+    const dt = Math.min(0.05, (ts - last) / 1000 || 0); last = ts;
+    if (!LZ.m || document.hidden || !document.getElementById('m6').classList.contains('active')) return;
+    if (LZ.mode !== 'pause' && !matchMedia('(prefers-reduced-motion: reduce)').matches) LZ.u += dt * LZ.m.v * LZ.slow;
+    lzMonitor();
+  })(0);
+  lzCalc();
+}
+// Wheel: diameter and circumference fill each other in (circumference = π × diameter).
+function lzWheel(from) {
+  const d = document.getElementById('lz_dia'), c = document.getElementById('lz_wheel'), r = v => +v.toFixed(4);
+  if (from === 'd') { const v = parseFloat(d.value); c.value = v > 0 ? r(Math.PI * v) : ''; } else { const v = parseFloat(c.value); d.value = v > 0 ? r(v / Math.PI) : ''; }
+  lzCalc();
+}
+function lzSlide(i) {
+  const N = LZ_STEPS.length + 1; i = ((i % N) + N) % N; if (i === LZ.slide) return;
+  const dir = i > LZ.slide ? 'r' : 'l'; LZ.slide = i;
+  document.querySelectorAll('#lz_slides .lz-slide').forEach(s => s.classList.remove('on', 'from-l', 'from-r'));
+  document.getElementById('lz_sl' + i).classList.add('on', 'from-' + dir);
+  document.querySelector('.main').scrollTop = 0; if (matchMedia('(max-width:760px)').matches) document.getElementById('m6').scrollIntoView();
+  lzDots();
+}
+function lzDots() {
+  const st = LZ.st || [];
+  document.getElementById('lz_dots').innerHTML = `<button class="lz-dot wide${LZ.slide === 0 ? ' on' : ''}" onclick="lzSlide(0)">Overview</button>`
+    + LZ_STEPS.map((s, k) => `<button class="lz-dot ${st[k] || ''}${LZ.slide === k + 1 ? ' on' : ''}" onclick="lzSlide(${k + 1})" title="${k + 1}. ${s.t}" aria-label="Step ${k + 1}: ${s.t}">${k + 1}</button>`).join('');
+}
+function lzWheelSvg(M) {
+  const n = fmtN, r = 27, C = 2 * Math.PI * r, x0 = 44, y = 96;
+  document.getElementById('lz_wheel_svg').innerHTML = `
+    <line x1="${x0}" y1="${y + r}" x2="${x0 + C + 26}" y2="${y + r}" stroke="#5a6472" stroke-width="2"/>
+    <line class="lz-trail" x1="${x0}" y1="${y + r}" x2="${x0 + C}" y2="${y + r}" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" style="--c:${C.toFixed(1)}"/>
+    <line x1="${x0}" y1="${y + r + 6}" x2="${x0}" y2="${y + r + 16}" stroke="#a3aebd"/><line x1="${x0 + C}" y1="${y + r + 6}" x2="${x0 + C}" y2="${y + r + 16}" stroke="#a3aebd"/>
+    <text x="${x0 + C / 2}" y="${y + r + 30}" fill="#fbbf24" font-size="13" font-weight="600" text-anchor="middle" font-family="Archivo,DM Sans,sans-serif">one turn = π × ${n(M.circ / Math.PI, 2)} = ${n(M.circ, 2)} mm</text>
+    <g class="lz-roll" style="--c:${C.toFixed(1)}px"><g class="lz-spin"><circle cx="${x0}" cy="${y}" r="${r}" fill="#12161d" stroke="#e9edf2" stroke-width="3"/><circle cx="${x0}" cy="${y}" r="${r * 0.42}" fill="#2b313b" stroke="#6E7A8C"/>
+      <line x1="${x0 - r}" y1="${y}" x2="${x0 + r}" y2="${y}" stroke="#6EF0C2" stroke-width="2"/><circle cx="${x0}" cy="${y + r}" r="3.5" fill="#fbbf24"/></g></g>
+    <text x="${x0}" y="${y - r - 12}" fill="#6EF0C2" font-size="12.5" font-weight="600" text-anchor="middle" font-family="Archivo,DM Sans,sans-serif">D = ${n(M.circ / Math.PI, 2)} mm</text>
+    <g font-family="JetBrains Mono,monospace" font-size="12" fill="#A3AEBD"><text x="262" y="56">÷ ${n(M.I.ppr, 0)} pulses</text><text x="262" y="74" fill="#E9EDF2">= ${n(M.mmPulse, 5)} mm per pulse</text>
+      <text x="262" y="104">÷ ${M.I.quad}  (×${M.I.quad} counting)</text><text x="262" y="122" fill="#6EF0C2" font-weight="600">= ${n(M.mmTick, 5)} mm per tick</text></g>`;
+}
+
+function lzRead() {
+  const v = id => { const x = parseFloat(document.getElementById(id).value); return isFinite(x) ? x : 0; }, s = id => document.getElementById(id).value;
+  return {
+    feat: v('lz_feat'), ppf: LZ_PPF[s('lz_purpose')], fov: v('lz_fov'), px: v('lz_px'), code: v('lz_code'),
+    n: v('lz_n'), pitch: v('lz_pitch'), width: v('lz_width'), bpp: LZ_BPP[s('lz_fmt')], fmt: s('lz_fmt'), maxlr: v('lz_maxlr'), f: v('lz_f'), ic: LZ_IC[s('lz_mount')], mount: s('lz_mount'),
+    speed: toMMs(v('lz_speed'), s('lz_speed_u')), ppr: v('lz_ppr'), wheel: v('lz_wheel'), wheelT: 'c', quad: +s('lz_quad'), fin: v('lz_fin'), fout: v('lz_fout'),
+    tlr: v('lz_mvs_tlr'), ctMm: v('lz_ct_mm'), ctN: v('lz_ct_n'),
+    exp: v('lz_exp'), ovh: v('lz_ovh'), grey: v('lz_grey'), greyT: v('lz_greyt'),
+    spacing: v('lz_spacing'), h: v('lz_h'), sdist: v('lz_sdist'), sresp: v('lz_sresp'), cap: LZ_IF[s('lz_if')], tool: v('lz_tool'), ma: v('lz_ma'), mc: v('lz_mc'),
+  };
+}
+
+// Ticks per line → PreDivider × PostDivider ÷ Multiplier. Smallest multiplier that lands within 0.05% wins (less jitter).
+function lzSolveConv(tpl) {
+  let best = null;
+  for (let mul = 1; mul <= 32; mul++) {
+    const d = Math.max(1, Math.round(tpl * mul)), err = Math.abs(d / mul / tpl - 1);
+    if (!best || err < best.err - 1e-9) best = { mul, d, err };
+    if (err < 5e-4) break;
+  }
+  let pre = best.d, post = 1;
+  if (pre > 256) {
+    post = Math.min(64, Math.ceil(pre / 256));
+    for (let p = post; p <= 64; p++) if (best.d % p === 0 && best.d / p <= 256) { post = p; break; }
+    pre = Math.min(256, Math.round(best.d / post));
+  }
+  return { pre, mul: best.mul, post, tpl: pre * post / best.mul };
+}
+
+function lzModel(I, cv) {
+  if (!['feat', 'ppf', 'fov', 'px', 'n', 'pitch', 'width', 'maxlr', 'f', 'speed', 'ppr', 'wheel', 'quad', 'exp', 'spacing', 'h'].every(k => I[k] > 0)) return null;
+  const M = { I, cv, v: I.speed };                                        // v in mm/s
+  M.circ = I.wheelT === 'd' ? Math.PI * I.wheel : I.wheel;
+  M.mmPulse = M.circ / I.ppr; M.mmTick = M.mmPulse / I.quad;
+  M.reqPx = I.feat / I.ppf; M.ppfA = I.feat / I.px;
+  M.pixNeed = I.fov / I.px; M.pixReq = I.fov / M.reqPx; M.fovImg = I.width * I.px;
+  M.sensorLen = I.n * I.pitch / 1000; M.mag = I.pitch / 1000 / I.px; M.wd = I.f * (1 + 1 / M.mag); // thin lens
+  M.tplT = I.px / M.mmTick; M.tpl = cv.pre * cv.post / cv.mul; M.lp = M.tpl * M.mmTick;           // mm of belt per line
+  M.aspect = I.px / M.lp - 1;                                             // + = stretched along the belt
+  M.lr = M.v / M.lp; M.fTick = M.v / M.mmTick; M.fChan = M.v / M.mmPulse;
+  M.period = 1e6 / M.lr; M.maxExp = M.period - I.ovh;                     // µs
+  M.blurMm = M.v * I.exp * 1e-6; M.blurPx = M.blurMm / M.lp; M.expBlur = 0.5 * M.lp / M.v * 1e6; // µs for 0.5 px blur
+  M.lrMax = Math.min(I.maxlr, 1e6 / (I.exp + I.ovh)); M.vMax = M.lrMax * M.lp; M.margin = M.vMax / M.v - 1;
+  M.light = I.grey > 0 && I.greyT > 0 ? I.greyT / I.grey : null;
+  M.pitchLines = I.spacing / M.lp; M.frameT = I.h / M.lr; M.trigT = I.spacing / M.v;              // s
+  M.k = Math.max(1, Math.ceil(M.frameT / M.trigT - 1e-9)); M.maxH = Math.floor(M.trigT * M.lr);   // 1 object in k is captured
+  M.delayLines = I.sdist / M.lp; M.jitMm = M.v * I.sresp / 1000;
+  M.mb = I.width * M.lr * I.bpp / 1e6;
+  M.availMs = M.trigT * 1000; M.procRatio = I.tool > 0 ? I.tool / M.availMs : null;
+  return M;
+}
+
+function lzSteps(M) {
+  const I = M.I, n = fmtN, S = [], add = (t, v, u, c, st, note) => S.push({ t, v, u, c, st, note });
+  const cv = M.cv, set = `${cv.pre}${cv.post > 1 ? ' × ' + cv.post : ''} ÷ ${cv.mul}`;
+  add('Pixel size needed', n(M.reqPx, 4), 'mm per pixel', `${n(I.feat, 3)} mm ÷ ${I.ppf} px`,
+    I.px <= M.reqPx * 1.001 ? 'pass' : M.ppfA >= 2 ? 'warn' : 'fail',
+    I.px <= M.reqPx * 1.001 ? `You run at ${n(I.px, 4)} mm/px, which puts ${n(M.ppfA, 1)} px on the feature.`
+      : `You run at ${n(I.px, 4)} mm/px: only ${n(M.ppfA, 1)} px on the feature, short of the ${I.ppf} px this purpose needs.`);
+  add('Field of view and pixels', n(Math.ceil(M.pixNeed), 0), 'px needed', `${n(I.fov, 1)} mm ÷ ${n(I.px, 4)} mm`,
+    M.pixNeed <= I.width ? 'pass' : M.pixNeed <= I.n ? 'warn' : 'fail',
+    (M.pixNeed <= I.width ? `Your ${n(I.width, 0)} px image covers ${n(M.fovImg, 1)} mm.` : M.pixNeed <= I.n ? `Wider than the ${n(I.width, 0)} px image width: raise Width in the camera.` : `More than this ${n(I.n, 0)} px sensor has.`)
+    + (M.pixReq > I.n ? ` At the ${n(M.reqPx, 4)} mm/px from step 1 you'd need ${n(Math.ceil(M.pixReq), 0)} px: an 8K camera or two cameras.` : M.reqPx < I.px ? ` At the ${n(M.reqPx, 4)} mm/px from step 1 you'd need ${n(Math.ceil(M.pixReq), 0)} px, which this sensor has.` : ''));
+  add('Lens: magnification and working distance', n(M.wd, 0), 'mm working distance', `m = ${n(I.pitch, 2)} µm ÷ ${n(I.px, 4)} mm = ${n(M.mag, 4)};  WD ≈ ${n(I.f, 1)} × (1 + 1/m)`,
+    M.sensorLen <= I.ic ? 'pass' : 'fail',
+    `The sensor line is ${n(M.sensorLen, 2)} mm long. ` + (M.sensorLen <= I.ic ? `The lens image circle (about ${n(I.ic, 1)} mm) covers it.` : `The lens image circle (about ${n(I.ic, 1)} mm) is too small: use an M42 or F-mount lens.`) + ' Thin-lens estimate, lens to belt.');
+  const tr = I.px / M.mmTick;
+  add('Encoder resolution', n(M.mmTick, 5), 'mm per tick', `circumference = π × ${n(M.circ / Math.PI, 2)} mm = ${n(M.circ, 2)} mm;  ${n(M.circ, 2)} ÷ ${n(I.ppr, 0)} PPR ÷ ${I.quad} = ${n(M.mmTick, 5)} mm`,
+    tr >= 5 ? 'pass' : tr >= 1 ? 'warn' : 'fail',
+    tr >= 5 ? `One pixel is ${n(tr, 1)} ticks, so the camera can divide down to exactly one pixel.` + (tr > 25 ? ' Finer than needed: watch the frequency in step 7.' : '')
+      : tr >= 1 ? `One pixel is only ${n(tr, 1)} ticks. Aim for 5 to 20: use more PPR or a smaller wheel.` : 'A tick is bigger than a pixel. The camera has to multiply, which adds jitter: use more PPR or a smaller wheel.');
+  const lrU = M.lr / I.maxlr;
+  add('Line rate', n(M.lr, 1), 'lines per second', `${n(M.v, 1)} mm/s ÷ ${n(M.lp, 4)} mm`,
+    lrU <= 0.8 ? 'pass' : lrU <= 1 ? 'warn' : 'fail',
+    `${n(lrU * 100, 0)}% of the camera's ${n(I.maxlr, 0)} Hz in this pixel format.` + (lrU > 1 ? ' Too fast: slow the belt, use a bigger pixel or a faster camera.' : ''));
+  const ae = Math.abs(M.aspect);
+  const sv = M.solved || cv, calc = `${sv.pre}${sv.post > 1 ? ' × ' + sv.post : ''} ÷ ${sv.mul}`;
+  add('Frequency converter', calc, 'Pre' + (sv.post > 1 ? ' × Post' : '') + ' ÷ Mult, calculated', `ticks per line = ${n(I.px, 4)} mm ÷ ${n(M.mmTick, 5)} mm = ${n(M.tplT, 3)}`,
+    ae <= 0.01 ? 'pass' : ae <= 0.03 ? 'warn' : 'fail',
+    (M.own ? `You are trying ${set} below instead. That gives ` : 'This setting gives ') + `${n(M.tpl, 3)} ticks per line, so one line is ${n(M.lp, 4)} mm of belt. ` + (ae <= 0.01 ? 'Pixels are square.' : M.aspect > 0 ? 'The image is too tall: increase PreDivider, or decrease Multiplier.' : 'The image is too short: decrease PreDivider, or increase Multiplier.') + (cv.mul > 8 ? ' Keep the multiplier small if you can: it adds jitter.' : ''));
+  const fOk = (!I.fin || M.fTick / 1000 <= I.fin) && (!I.fout || M.fChan / 1000 <= I.fout);
+  add('Encoder signal frequency', n(M.fTick / 1000, 1), 'kHz counted', `${n(M.v, 1)} mm/s ÷ ${n(M.mmTick, 5)} mm`,
+    !fOk ? 'fail' : (I.fin || I.fout) ? 'pass' : 'warn',
+    `${n(M.fChan / 1000, 1)} kHz on each encoder channel. ` + (!fOk ? 'Over the limit you entered: at high speed with a fine encoder this fails first.' : (I.fin || I.fout) ? 'Inside the limits you entered.' : 'Enter the camera and encoder limits on this slide to check them. At high speed with a fine encoder this fails first.'));
+  add('Exposure and motion blur', n(M.blurPx, 2), 'px of blur', `${n(M.v, 1)} mm/s × ${n(I.exp, 1)} µs = ${n(M.blurMm, 3)} mm`,
+    I.exp > M.maxExp ? 'fail' : M.blurPx <= 0.5 ? 'pass' : M.blurPx <= 1 ? 'warn' : 'fail',
+    `Line period is ${n(M.period, 0)} µs, so exposure must stay under ${n(M.maxExp, 0)} µs. ` + (I.exp > M.maxExp ? 'Your exposure is longer than that: lines get dropped.' : M.blurPx <= 0.5 ? 'Blur is under 0.5 px, fine for grading.' : `Keep blur at or under 0.5 px for grading: that is ${n(M.expBlur, 0)} µs here.`));
+  add('Maximum belt speed', n(M.vMax * 60 / 1000, 1), 'm/min', `${n(M.lrMax, 0)} Hz × ${n(M.lp, 4)} mm = ${n(M.vMax, 0)} mm/s`,
+    M.margin >= 0.25 ? 'pass' : M.margin >= 0 ? 'warn' : 'fail',
+    `The camera reaches ${n(M.lrMax, 0)} Hz at ${n(I.exp, 0)} µs exposure. ` + (M.margin >= 0 ? `That is ${n(M.margin * 100, 0)}% above your belt speed` + (M.margin >= 0.25 ? '.' : ': aim for 20 to 30% margin.') : 'Your belt is faster than this: lines get dropped.'));
+  if (M.light) {
+    const gB = Math.max(1, Math.min(M.expBlur, M.maxExp) / I.exp), gMax = Math.max(1, M.maxExp / I.exp), rem = M.light / gB;
+    add('Light budget', n(M.light, 1) + '×', 'more light × exposure', `${n(I.greyT, 0)} ÷ ${n(I.grey, 0)};  brightness ∝ light × exposure ÷ f-number²`,
+      M.light <= 1.1 ? 'pass' : 'warn',
+      M.light <= 1.1 ? 'Brightness is where you want it.'
+        : `Exposure can go to ${n(Math.min(M.expBlur, M.maxExp), 0)} µs before blur passes 0.5 px (${n(gB, 1)}×); the ${n(M.maxExp, 0)} µs line limit would give ${n(gMax, 1)}×. `
+          + (rem > 1.05 ? `The other ${n(rem, 1)}× has to come from the light: brighter or more focused, or ${n(Math.log2(rem), 1)} f-stops more open. Gain (${n(20 * Math.log10(rem), 0)} dB) only as a last resort.` : 'That is enough on its own.'));
+  } else add('Light budget', '—', '', 'brightness ∝ light × exposure ÷ f-number²', 'warn', 'Enter the brightness now and the brightness you want.');
+  add('Frame height and frame time', n(M.frameT * 1000, 1), 'ms per frame', `${n(I.h, 0)} lines ÷ ${n(M.lr, 0)} lines/s;  objects ${n(M.pitchLines, 0)} lines apart`,
+    M.k === 1 ? 'pass' : 'fail',
+    `A new object arrives every ${n(M.availMs, 1)} ms. ` + (M.k === 1 ? 'The frame finishes before the next trigger.' : `The frame is still running when the next trigger comes, so only 1 object in ${M.k} is captured. Keep Height at or under ${n(M.maxH, 0)} lines.`));
+  add('Sensor position and trigger delay', n(M.delayLines, 0), 'lines of delay', `${n(I.sdist, 1)} mm ÷ ${n(M.lp, 4)} mm`, 'pass',
+    `Trigger jitter is ${n(M.jitMm, 2)} mm (${n(M.jitMm / M.lp, 1)} lines) from a ${n(I.sresp, 2)} ms sensor: small and constant. Set the delay in lines, not µs, so it holds at any speed.`);
+  const bU = M.mb / I.cap;
+  add('Bandwidth', n(M.mb, 1), 'MB/s', `${n(I.width, 0)} px × ${n(M.lr, 0)} lines/s × ${I.bpp} byte${I.bpp > 1 ? 's' : ''}`,
+    bU <= 0.8 ? 'pass' : bU <= 1 ? 'warn' : 'fail',
+    `${n(M.mb * 8, 0)} Mbit/s, ${n(bU * 100, 0)}% of what this interface carries (about ${n(I.cap, 0)} MB/s).` + (bU > 1 ? ' Too much: narrow the image, use Mono8, or move to 10GigE or CoaXPress.' : ''));
+  if (M.procRatio) add('Processing time', n(M.availMs, 0), 'ms available per image', `1 ÷ ${n(1000 / M.availMs, 1)} images per second`,
+    M.procRatio <= 1 ? 'pass' : 'fail',
+    M.procRatio <= 1 ? `Your tool takes ${n(I.tool, 0)} ms, so every object is processed.` : `Your tool takes ${n(I.tool, 0)} ms, so only about 1 object in ${Math.round(M.procRatio)} is processed. Every object needs a faster tool, a GPU, or ${Math.ceil(M.procRatio)} images processed in parallel.`);
+  else add('Processing time', n(M.availMs, 0), 'ms available per image', `1 ÷ ${n(1000 / M.availMs, 1)} images per second`, 'warn', 'Enter how long your vision tool takes.');
+  if (I.ma > 0 && I.mc > 0) {
+    const e = I.ma / I.mc - 1, fix = lzSolveConv(M.tpl * I.ma / I.mc);
+    add('Final check: aspect ratio', (e >= 0 ? '+' : '') + n(e * 100, 1) + '%', 'measured', `(${n(I.ma, 1)} px ÷ ${n(I.mc, 1)} px − 1) × 100`,
+      Math.abs(e) <= 0.01 ? 'pass' : Math.abs(e) <= 0.03 ? 'warn' : 'fail',
+      Math.abs(e) <= 0.01 ? 'Within 1%: good for grading and measurement.' : `${e > 0 ? 'Stretched' : 'Squashed'} along the belt. To correct it, run ${n(M.tpl * I.ma / I.mc, 2)} ticks per line: PreDivider ${fix.pre}, Multiplier ${fix.mul}${fix.post > 1 ? ', PostDivider ' + fix.post : ''}.`);
+  } else add('Final check: aspect ratio', (ae < 5e-4 ? '0' : (M.aspect > 0 ? '+' : '') + n(M.aspect * 100, 1)) + '%', 'predicted', '(pixels along belt ÷ pixels across − 1) × 100',
+    ae <= 0.01 ? 'pass' : ae <= 0.03 ? 'warn' : 'fail', 'Predicted from the converter setting. Run a square or a ruler grid through and enter what you measure on this slide: target within 1%.');
+  return S;
+}
+
+function lzBox(k) { return document.querySelector('.lz-sl input[data-k="' + k + '"]'); }
+function lzAuto(on) { LZ.auto = on; document.getElementById('lz_auto').value = on ? '1' : '0'; }
+// Which counting mode (1, 2 or 4) a measured counts-per-pulse ratio matches, within 10%. 0 = none.
+function lzMode(ratio) { return [1, 2, 4].find(q => Math.abs(ratio / q - 1) < 0.1) || 0; }
+function lzSetConv(pre, mul, post) { [['pre', pre], ['mul', mul], ['post', post]].forEach(([k, v]) => { document.getElementById('lz_' + k).value = v; }); }
+function lzUseSolved() { const c = lzConvNow(); if (!LZ.auto) LZ.prev = c; lzAuto(true); lzCalc(); }
+function lzUsePrev() { lzAuto(false); lzSetConv(LZ.prev.pre, LZ.prev.mul, LZ.prev.post); lzCalc(); }
+function lzConvNow() { const g = k => +document.getElementById('lz_' + k).value; return { pre: g('pre'), mul: g('mul'), post: g('post') }; }
+function lzSpeed(mode) { LZ.mode = mode; ['auto', 'real', 'pause'].forEach(k => document.getElementById('lz_c_' + k).classList.toggle('sel', k === mode)); lzCalc(); }
+
+function lzCalc() {
+  const I = lzRead(), n = fmtN, $ = id => document.getElementById(id);
+  const circ = I.wheelT === 'd' ? Math.PI * I.wheel : I.wheel, mmTick = circ / I.ppr / I.quad;
+  const solved = I.px > 0 && mmTick > 0 && isFinite(mmTick) ? lzSolveConv(I.px / mmTick) : null;
+  if (LZ.auto && solved) lzSetConv(solved.pre, solved.mul, solved.post);
+  const cv = lzConvNow(); ['pre', 'mul', 'post'].forEach(k => { const b = lzBox(k); if (b !== document.activeElement) b.value = cv[k]; });
+  const M = lzModel(I, cv); LZ.m = M; LZ.rev++;
+  const fmt = c => `${c.pre}${c.post > 1 ? ' × ' + c.post : ''} / ${c.mul}`, own = !LZ.auto && !!solved && fmt(cv) !== fmt(solved);
+  if (M) { M.solved = solved; M.own = own; }
+  $('lz_state').className = 'lz-state' + (own ? ' own' : '');
+  $('lz_state').textContent = own ? `You are trying your own setting, ${fmt(cv)}. The calculated one is ${fmt(solved)}. Every check on this page uses your setting until you press "Calculated setting".`
+    : LZ.auto ? 'This is the calculated setting. It follows the numbers on the other slides.' : 'Your setting is the same as the calculated one.';
+  $('lz_b_solved').textContent = solved ? `Calculated setting ${fmt(solved)}` : 'Calculated setting';
+  $('lz_b_prev').textContent = `Previous setting ${LZ.prev.pre}${LZ.prev.post > 1 ? ' × ' + LZ.prev.post : ''} / ${LZ.prev.mul}`;
+  if (!M) {
+    $('lz_verdict').innerHTML = '<span class="lz-pill warn">Every number on the slides has to be above zero to run the checks</span>';
+    LZ_STEPS.forEach((s, k) => { $('lz_s' + (k + 1)).innerHTML = ''; }); $('lz_sum').innerHTML = ''; $('lz_key').innerHTML = ''; $('lz_lab_cards').innerHTML = ''; $('lz_mvs').innerHTML = ''; LZ.st = []; lzDots(); return;
+  }
+  LZ.slow = LZ.mode === 'real' ? 1 : Math.min(1, 1.4 * I.spacing / M.v);
+  $('lz_slowtxt').textContent = LZ.mode === 'pause' ? 'Paused' : LZ.slow >= 0.999 ? 'Real time' : `Slowed ${n(1 / LZ.slow, 0)}× so you can follow it`;
+  // converter panel
+  const tile = (a, b, c, hot) => `<div class="lz-tile${hot ? ' hot' : ''}"><small>${a}</small><b>${b}</b><small>${c}</small></div>`;
+  $('lz_tiles').innerHTML = tile('Wheel', n(M.circ, 1) + ' mm', 'per turn') + tile('Encoder', n(I.ppr, 0), 'pulses per turn') + tile(`×${I.quad} counting`, n(M.mmTick, 5) + ' mm', 'per tick')
+    + tile('Converter', n(M.tpl, 3), 'ticks per line', true) + tile('One line', n(M.lp, 4) + ' mm', 'of belt') + tile('Line rate', n(M.lr, 1), 'lines per second');
+  lzStrip(M);
+  const code = I.code > 0 ? I.code : 6, ax = code / I.px, al = code / M.lp, ae = Math.abs(M.aspect);
+  lzCompare(M, ax);
+  $('lz_real_c').textContent = `square, ${n(code, 2)} × ${n(code, 2)} mm`;
+  $('lz_made_c').innerHTML = `<b>${n(ax, 0)} px wide × ${n(al, 0)} px tall</b><br>wide: ${n(code, 2)} mm ÷ ${n(I.px, 4)} mm per pixel<br>tall: ${n(code, 2)} mm ÷ ${n(M.lp, 4)} mm per line`;
+  const shape = ae <= 0.01 ? 'Square' : M.aspect > 0 ? 'Too tall' : 'Too short', sc = ae <= 0.01 ? ['ok', 'gn'] : ae <= 0.03 ? ['warn', 'am'] : ['fail', 'rd'];
+  $('lz_lab_cards').innerHTML = rc(`Line rate at ${n(M.v * 60 / 1000, 1)} m/min`, n(M.lr, 1), 'Hz', `${n(M.v, 1)} mm/s ÷ ${n(M.lp, 4)} mm`, 'hi', 'cy') + rc('Target (cross pixel)', n(I.px, 4), 'mm', `${n(M.tplT, 3)} ticks per line would be exact`)
+    + rc('Shape', shape, ae <= 0.01 ? 'pixels are square' : `${M.aspect > 0 ? '+' : ''}${n(M.aspect * 100, 1)}% along the belt`, ae <= 0.01 ? '' : M.aspect > 0 ? 'Increase PreDivider, or decrease Multiplier' : 'Decrease PreDivider, or increase Multiplier', sc[0], sc[1]);
+  lzMvs(M);
+  // key numbers beside the image
+  $('lz_key').innerHTML = rc('Line rate', n(M.lr, 1), 'lines/s', '', 'hi', 'cy') + rc('Max belt speed', n(M.vMax * 60 / 1000, 1), 'm/min', '', M.margin >= 0.25 ? 'ok' : 'warn', M.margin >= 0.25 ? 'gn' : 'am')
+    + rc('Motion blur', n(M.blurPx, 2), 'px', '', M.blurPx <= 0.5 ? 'ok' : 'warn', M.blurPx <= 0.5 ? 'gn' : 'am') + rc('Objects captured', M.k === 1 ? 'All' : `1 in ${M.k}`, M.k === 1 ? 'every trigger' : 'frame too long', '', M.k === 1 ? 'ok' : 'fail', M.k === 1 ? 'gn' : 'rd');
+  // one result per slide, plus the list on the overview
+  const S = lzSteps(M), word = { pass: 'OK', warn: 'Check', fail: 'Fix' };
+  S.forEach((s, i) => { $('lz_s' + (i + 1)).innerHTML = `<div class="lz-step big ${s.st}"><h3>Result<span class="badge ${s.st}">${word[s.st]}</span></h3><div class="v">${s.v}<small>${s.u}</small></div><div class="c">${s.c}</div><div class="t">${s.note}</div></div>`; });
+  $('lz_sum').innerHTML = S.map((s, i) => `<button class="lz-row ${s.st}" onclick="lzSlide(${i + 1})"><span class="n">${i + 1}</span><span class="tt">${s.t}</span><span class="vv">${s.v} <small>${s.u}</small></span><span class="badge ${s.st}">${word[s.st]}</span></button>`).join('');
+  const cnt = st => S.filter(s => s.st === st).length;
+  $('lz_verdict').innerHTML = `<span class="lz-pill pass">${cnt('pass')} of ${S.length} checks OK</span>` + (own ? `<button class="lz-pill warn" onclick="lzSlide(6)">Own converter setting ${fmt(cv)} in use</button>` : '')
+    + S.map((s, i) => s.st === 'pass' ? '' : `<button class="lz-pill ${s.st}" onclick="lzSlide(${i + 1})">${i + 1}. ${s.t.replace(/^Final check: /, '').replace(/:.*$/, '')}</button>`).join('');
+  LZ.st = S.map(s => s.st); lzDots(); lzWheelSvg(M);
+}
+
+// What MVS should show for these numbers, and a verdict on any reading typed in on slide 6.
+function lzMvs(M) {
+  const I = M.I, n = fmtN, q = I.quad, push = I.ctMm > 0 ? I.ctMm : 40;
+  let h = rc('Trigger Line Rate (Hz)', n(M.fTick, 0), 'Hz, ticks per second', `Frequency Converter Control. ${n(M.v, 1)} mm/s ÷ ${n(M.mmTick, 5)} mm. At ×1 it would read ${n(M.fChan, 0)}.`)
+    + rc('Resulting Trigger Line Rate (Hz)', n(M.lr, 1), 'Hz, lines per second', `The line under PostDivider. ${n(M.fTick, 0)} ÷ ${n(M.tpl, 3)} ticks per line.`)
+    + rc(`Encoder Counter after ${n(push, 0)} mm`, n(push / M.mmTick, 0), 'counts', `Encoder Control, after Encoder Counter Reset. At ×1 it would read ${n(push / M.mmPulse, 0)}.`);
+  if (I.tlr > 0) {
+    const m = lzMode(I.tlr / M.fChan), sp = I.tlr * M.mmTick * 60 / 1000;
+    h += m === q ? rc('Your Trigger Line Rate', `×${q} confirmed`, `${n(I.tlr, 0)} Hz read`, `At that reading the belt is running ${n(sp, 1)} m/min.`, 'ok', 'gn')
+      : m ? rc('Your Trigger Line Rate', `Looks like ×${m}`, `${n(I.tlr, 0)} Hz read`, `Not ×${q}. Change Counting on step 4 to ×${m}, or check the encoder mode in MVS.`, 'fail', 'rd')
+      : rc('Your Trigger Line Rate', 'No match', `${n(I.tlr, 0)} Hz read`, `It fits none of ×1, ×2 or ×4 at ${n(M.v * 60 / 1000, 1)} m/min. Check the belt speed, the wheel and the PPR.`, 'warn', 'am');
+  }
+  if (I.ctN > 0 && I.ctMm > 0) {
+    const m = lzMode(I.ctN * M.mmPulse / I.ctMm), tick = I.ctMm / I.ctN;
+    h += m === q ? rc('Your counter test', `×${q} confirmed`, `${n(tick, 5)} mm per count`, `Calculated ${n(M.mmTick, 5)} mm per tick. A ruler push is only good to about 1 mm, so small differences are normal.`, 'ok', 'gn')
+      : m ? rc('Your counter test', `Looks like ×${m}`, `${n(tick, 5)} mm per count`, `Not ×${q}. Change Counting on step 4 to ×${m}.`, 'fail', 'rd')
+      : rc('Your counter test', 'No match', `${n(tick, 5)} mm per count`, `Expected ${n(M.mmTick, 5)} mm. Check the wheel size and the PPR, and that the counter did not pass Encoder Counter Max.`, 'warn', 'am');
+  }
+  document.getElementById('lz_mvs').innerHTML = h;
+}
+
+function lzStrip(M) {
+  const n = fmtN, W = 800, lines = 3, span = Math.max(M.tpl, 1) * lines, x = t => 20 + t * (W - 40) / span;
+  let s = '';
+  if (span <= 320) for (let t = 0; t <= span + 1e-6; t++) s += `<line x1="${x(t).toFixed(1)}" y1="20" x2="${x(t).toFixed(1)}" y2="36" stroke="#5a6472" stroke-width="1"/>`;
+  else s += `<rect x="20" y="22" width="${W - 40}" height="12" fill="#3a4350"/>`;
+  for (let t = 0; t <= span + 1e-6; t += M.tpl) s += `<line x1="${x(t).toFixed(1)}" y1="4" x2="${x(t).toFixed(1)}" y2="52" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>`;
+  document.getElementById('lz_strip').innerHTML = s;
+  document.getElementById('lz_strip_top').textContent = `${n(span * M.mmTick, 3)} mm of belt: each grey tick = ${n(M.mmTick, 5)} mm, each amber bar = one camera line`;
+  document.getElementById('lz_strip_cap').textContent = `${n(M.tpl, 3)} ticks between amber bars → ${n(M.lp, 4)} mm per line`;
+}
+
+// Code pattern into a rectangle (same pattern the DOF simulator uses).
+function lzCode(g, x, y, w, h) {
+  g.fillStyle = '#e9edf2'; g.fillRect(x, y, w, h);
+  const N = dsCode.n + 2, mw = w / N, mh = h / N; g.fillStyle = '#12161d';
+  dsCode.m.forEach((on, i) => { if (on) g.fillRect(x + mw * (1 + i % dsCode.n), y + mh * (1 + Math.floor(i / dsCode.n)), mw + 0.4, mh + 0.4); });
+}
+function lzCanvas(id, w, h) {
+  const c = document.getElementById(id), d = window.devicePixelRatio || 1;
+  c.style.width = w + 'px'; c.style.height = h + 'px'; c.width = Math.round(w * d); c.height = Math.round(h * d);
+  const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return g;
+}
+// Drawn to scale: 2.2 screen px per camera px, so a bigger code gives a bigger picture (capped to fit the panel).
+function lzCompare(M, ax) {
+  const B = Math.max(48, Math.min(230, ax * 2.2)), r = Math.max(0.4, Math.min(2.2, 1 + M.aspect)), ae = Math.abs(M.aspect);
+  lzCode(lzCanvas('lz_real', B, B), 0, 0, B, B);
+  const g = lzCanvas('lz_made', B, B * r); lzCode(g, 0, 0, B, B * r);
+  g.strokeStyle = ae <= 0.01 ? '#34d399' : ae <= 0.03 ? '#fbbf24' : '#f87171'; g.lineWidth = 3; g.strokeRect(1.5, 1.5, B - 3, B * r - 3);
+}
+
+// Camera image monitor: the frame is built line by line as the object passes the scan line.
+// mytail: blur is an isotropic canvas blur standing in for the real along-belt smear; brightness is not simulated.
+// Upgrade path: 1D box filter along the belt and a grey-level model if the look has to be exact.
+function lzMonitor() {
+  const M = LZ.m, cv = document.getElementById('lz_mon'); if (!M || !cv.offsetWidth) return;
+  const W = cv.offsetWidth, H = cv.offsetHeight, d = window.devicePixelRatio || 1;
+  if (cv.width !== Math.round(W * d)) { cv.width = Math.round(W * d); cv.height = Math.round(H * d); }
+  const g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0);
+  const I = M.I, code = I.code > 0 ? I.code : 6;
+  const idx = Math.floor(LZ.u / I.spacing), z = LZ.u - idx * I.spacing;       // mm the current object is past the scan line
+  const captured = ((idx % M.k) + M.k) % M.k === 0;
+  const s = W / (2.7 * code / I.px);                                           // screen px per image px
+  const got = Math.min(z / M.lp, I.h), yR = Math.min(H, got * s);              // lines acquired so far
+  g.fillStyle = '#07090c'; g.fillRect(0, 0, W, H);
+  g.save(); g.beginPath(); g.rect(0, 0, W, yR); g.clip();
+  g.fillStyle = '#2a2f36'; g.fillRect(0, 0, W, H);
+  const cw = code / I.px * s, ch = code / M.lp * s, top = 0.25 * code / M.lp * s;
+  g.fillStyle = '#d7dce3'; g.fillRect(0, 0, W, 1.5 * code / M.lp * s);         // the label
+  const b = M.blurPx * s / 2.5; if (b > 0.35) g.filter = `blur(${Math.min(b, 12).toFixed(2)}px)`;
+  for (let j = -1; j <= 1; j++) lzCode(g, W / 2 - cw / 2 + j * cw * 1.42, top, cw, ch);
+  g.filter = 'none';
+  if (!captured) { g.fillStyle = 'rgba(40,12,14,.88)'; g.fillRect(0, 0, W, H); }
+  g.restore();
+  if (I.h * s < H) { g.strokeStyle = 'rgba(163,174,189,.6)'; g.setLineDash([5, 5]); g.beginPath(); g.moveTo(0, I.h * s); g.lineTo(W, I.h * s); g.stroke(); g.setLineDash([]); }
+  if (got < I.h && yR < H) { g.fillStyle = '#6EF0C2'; g.shadowColor = '#6EF0C2'; g.shadowBlur = 12; g.fillRect(0, yR - 1, W, 2); g.shadowBlur = 0; }
+  const txt = captured ? `Line ${Math.floor(got)} of ${I.h}` : 'Trigger ignored: the last frame is still running';
+  g.font = '600 12px Archivo, DM Sans, sans-serif'; g.textBaseline = 'middle';
+  g.fillStyle = 'rgba(7,9,12,.82)'; g.beginPath(); g.roundRect(8, H - 32, g.measureText(txt).width + 20, 24, 12); g.fill();
+  g.fillStyle = captured ? '#6EF0C2' : '#f87171'; g.fillText(txt, 18, H - 19.5);
+}
+
 // Self-check for the new solvers. Run mvSelfTest() in the browser console; throws on failure.
 function mvSelfTest() {
   const ok = (c, m) => { if (!c) throw new Error('self-test: ' + m); };
@@ -2974,6 +3613,15 @@ function mvSelfTest() {
   ok(Math.abs(tcFov(3.5, 2448, 0.5) - 17.136) < 1e-9, 'telecentric FOV (3.5 µm × 2448 / 0.5 = 17.136 mm)');
   const fit4 = mlFit(4, 1000, 200, 0.1, 8.4456, 7.0656, 2448), row = fit4.find(o => o.c === 4);
   ok(Math.abs(row.fovW - 1000 / 3.7) < 1e-9 && fit4[0] === row, 'multi-camera: 4 cameras over 1000 mm, one row is best');
+  // Line scan worked example: 4096 px, 7 µm, 10,000 PPR on 200 mm per turn, ×4, 26 m/min, 0.1025 mm/px
+  const lzI = { feat: .25, ppf: 5, fov: 250, px: .1025, code: 6.15, n: 4096, pitch: 7, width: 2496, bpp: 1, maxlr: 28000, f: 55, ic: 43, speed: 26 * 1000 / 60, ppr: 10000, wheel: 200, wheelT: 'c', quad: 4,
+    exp: 90, ovh: 2.5, grey: 30, greyT: 200, spacing: 26.7, h: 240, sdist: 50, sresp: .5, cap: 115, tool: 350 };
+  const lzC = lzSolveConv(.1025 / .005), LM = lzModel(lzI, lzC);
+  ok(lzC.pre === 41 && lzC.mul === 2 && lzC.post === 1, 'line scan converter 20.5 = 41 / 2');
+  ok(Math.abs(LM.lr - 4227.6) < 1 && Math.abs(LM.fTick - 86667) < 1 && Math.abs(LM.blurPx - .38) < .01 && Math.abs(LM.vMax - 1108) < 1.5, 'line rate, encoder frequency, blur, max speed');
+  ok(LM.k === 1 && lzModel({ ...lzI, h: 365 }, lzC).k === 2 && Math.abs(LM.delayLines - 487.8) < .1 && Math.abs(LM.mb - 10.55) < .01, 'frame time, trigger delay, bandwidth');
+  ok(Math.abs(55 * (1 + 1 / (4096 * .007 / 256)) - 546) < 1 && Math.abs(lzModel(lzI, { pre: 113, mul: 6, post: 1 }).aspect - .0885) < .001, 'thin-lens WD, aspect at 113 / 6');
+  ok(lzMode(86667 / LM.fChan) === 4 && lzMode(2000 * LM.mmPulse / 40) === 1 && lzMode(3) === 0, 'MVS readings map to the counting mode');
   return 'mvSelfTest passed';
 }
 
@@ -2989,7 +3637,6 @@ function showLoginError(inputEl, errEl, msg) {
 }
 
 function doLogout() {
-  if (!confirm('Lock the calculator and return to login screen?')) return;
   saveSession();
   sessionStorage.removeItem(AUTH_KEY);
   localStorage.removeItem(AUTH_KEY);
@@ -3076,7 +3723,7 @@ if (isLoggedIn()) {
 }
 
 // ═══════════════ NEW MODULES 13–17 ═══════════════
-const WIDE_MODULES = new Set(['m3','m4','m12','m13','m14','m15','m16','m18']);
+const WIDE_MODULES = new Set(['m3','m4','m6','m12','m13','m14','m15','m16','m18']);
 
 // Shared camera presets: [label, resW, resH, pixel µm]. Typical sensors, not tied to one vendor.
 const CAM_PRESETS = [
@@ -3113,7 +3760,7 @@ function camFrom(selId, rwId, rhId, pxId, customWrapId) {
   } else { [, rw, rh, px] = CAM_PRESETS[+v]; }
   return { rw, rh, px, sw: rw * px / 1000, sh: rh * px / 1000 };
 }
-const fmtN = (v, d = 3) => (v == null || !isFinite(v)) ? '—' : (+v.toFixed(d)).toLocaleString(undefined, { maximumFractionDigits: d });
+const fmtN = (v, d = 3) => (v == null || !isFinite(v)) ? '—' : ((+v.toFixed(d)) || 0).toLocaleString(undefined, { maximumFractionDigits: d });
 const STD_FOCALS = [2.8, 4, 6, 8, 12, 16, 25, 35, 50, 75, 100];
 
 // ── M13: SIMULATOR ──
@@ -3236,12 +3883,6 @@ function hkClear() {
 
 // ── M15: LENS ↔ SENSOR COMPATIBILITY ──
 // Typical active-area dimensions per optical format (mm). Image circle of a lens rated for format X ≈ diagonal of X.
-const FORMATS = [
-  ['1/4"', 3.2, 2.4], ['1/3"', 4.8, 3.6], ['1/2.9"', 4.97, 3.73], ['1/2.7"', 5.37, 4.04], ['1/2.5"', 5.76, 4.29],
-  ['1/2.3"', 6.17, 4.55], ['1/2"', 6.4, 4.8], ['1/1.8"', 7.18, 5.32], ['1/1.7"', 7.6, 5.7], ['2/3"', 8.8, 6.6],
-  ['1/1.2"', 11.25, 7.03], ['1/1.1"', 11.3, 8.24], ['1"', 12.8, 9.6], ['1.1"', 14.1, 10.3], ['1.2"', 14.6, 12.6],
-  ['4/3"', 17.3, 13.0], ['APS-C', 23.6, 15.7], ['35mm FF', 36, 24],
-].map(([n, w, h]) => ({ n, w, h, d: Math.hypot(w, h) }));
 let cpM = 's', cpSel = null;
 function mountHint(d) {
   if (d <= 8.0) return 'M12 (S-mount), CS or C';
@@ -3345,7 +3986,7 @@ function mlCalc() {
   const ov = Math.min(Math.max(+document.getElementById('ml_ov').value || 0, 0), 60) / 100;
   const body = +document.getElementById('ml_body').value || 0;
   const res = document.getElementById('ml_res');
-  if (!cam || !W || !H || !WD) { res.style.display = 'none'; alert_('ml_msg', 'info', 'Enter target width, length, working distance and a camera.'); return; }
+  if (!cam || !(W > 0) || !(H > 0) || !(WD > 0)) { res.style.display = 'none'; alert_('ml_msg', 'info', 'Enter target width, length, working distance and a camera.'); return; }
   let { sw, sh, rw, rh } = cam;
   if (document.getElementById('ml_or').value === 'port') [sw, sh, rw, rh] = [sh, sw, rh, rw];
   let m, f, fovW, fovH, fixed = null, fits = null;
@@ -3548,7 +4189,7 @@ function ucCalc() {
   document.getElementById('uc_u').innerHTML = UNITS.map(([k, l]) => `<option value="${k}"${k === 'in' ? ' selected' : ''}>${l}</option>`).join('');
   fillCamSelect('tc_cam', 6);
   document.getElementById('tc_fmt').innerHTML = FORMATS.map((f, i) => `<option value="${i}"${f.n === '2/3"' ? ' selected' : ''}>${f.n} (⌀ ${f.d.toFixed(1)} mm)</option>`).join('');
-  cpMode('s'); ucCalc(); hkSolve(); mlCalc(); tcCalc();
+  cpMode('s'); ucCalc(); hkSolve(); mlCalc(); tcCalc(); lzInit();
 })();
 </script>
 <script type="module">
@@ -3921,6 +4562,272 @@ function dofScene(host) {
   return S;
 }
 
+
+// ── small builders shared by the line scan rig and the page models ──
+const bx = (w, h, d, mat, x = 0, y = 0, z = 0) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); return m; };
+const rbx = (w, h, d, r, mat, x = 0, y = 0, z = 0) => { const m = new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, r), mat); m.position.set(x, y, z); return m; };
+const cylY = (r, h, mat, x = 0, y = 0, z = 0, seg = 48) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, seg), mat); m.position.set(x, y, z); return m; };
+const glow = (c, i = 1.6) => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: i });
+const soft = (c, o) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: o, side: THREE.DoubleSide, depthWrite: false });
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const flat = (w, d, mat, x = 0, y = 0, z = 0) => { const g = new THREE.PlaneGeometry(w, d); g.rotateX(-Math.PI / 2); const m = new THREE.Mesh(g, mat); m.position.set(x, y, z); return m; };
+const quad = (a, b, c, d, mat) => { const g = new THREE.BufferGeometry().setFromPoints([a, b, c, a, c, d]); g.computeVertexNormals(); return new THREE.Mesh(g, mat); };
+// camera looking straight down, lens front at height y
+function camDown(g, s, x, y, z, detail = false) { const c = buildCamera({ detail }); c.scale.setScalar(s); c.rotation.x = Math.PI / 2; c.position.set(x, y + c.userData.front * s, z); g.add(c); return c; }
+// view cone from an apex down to a w × d rectangle lying at height y
+function coneDown(g, apex, w, d, y, color, fill = 0.1) {
+  const k = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => V3(apex.x + a * w / 2, y, apex.z + b * d / 2));
+  g.add(lineSeg([apex, k[0], apex, k[1], apex, k[2], apex, k[3], k[0], k[1], k[1], k[2], k[2], k[3], k[3], k[0]], color, 0.85));
+  const f = flat(w, d, soft(color, fill), apex.x, y, apex.z); g.add(f); return f;
+}
+
+// ═══ 5. LINE SCAN RIG (Module 06): belt, encoder wheel, trigger sensor, line light, camera, frame window ═══
+// Belt width is always 10 units; everything along and across the belt is to scale with it.
+// The camera height is not to scale (a real working distance is often several belt widths); the label gives the real value.
+function lineRig(host) {
+  const S = stage(host, { fov: 30 });
+  const { scene, cam, ctl } = S;
+  ctl.maxDistance = 80; ctl.minDistance = 5;
+  const grid = new THREE.GridHelper(80, 80, 0x2a3442, 0x1d2530); grid.material.transparent = true; grid.material.opacity = 0.5; grid.position.y = -2.4; scene.add(grid);
+  const dyn = new THREE.Group(); scene.add(dyn);
+  const L = { wd: label('', 'b'), lr: label('', 'a'), enc: label('', 'o'), sen: label('', 's'), fr: label('', 's') };
+  Object.values(L).forEach(l => scene.add(l));
+  let rev = -1, R = null, framed = false;
+  const HC = 6.2, Z0 = -8.4, Z1 = 6.4;
+
+  function rowTexture(n, codeFracW, codeFracH) {
+    const c = document.createElement('canvas'); c.width = 96 * n; c.height = 64; const x = c.getContext('2d');
+    x.fillStyle = '#e9edf2'; x.fillRect(0, 0, c.width, c.height); x.fillStyle = '#12161d';
+    const cw = 96 * codeFracW, ch = 64 * codeFracH, N = 10;
+    for (let k = 0; k < n; k++) for (let i = 0; i < N; i++) for (let j = 0; j < N; j++)
+      if (i === 0 || j === N - 1 || (j === 0 && i % 2 === 0) || (i === N - 1 && j % 2 === 1) || Math.random() < 0.46)
+        x.fillRect(96 * k + (96 - cw) / 2 + i * cw / N, (64 - ch) / 2 + j * ch / N, cw / N + 0.6, ch / N + 0.6);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+  }
+
+  function build(M) {
+    disposeTree(dyn); dyn.clear();
+    const I = M.I, code = I.code > 0 ? I.code : 6, fmt = v => (+v.toPrecision(4)).toLocaleString();
+    const sc = 10 / (Math.max(M.fovImg, I.fov) * 1.12);
+    const rowW = I.fov * sc, rowH = Math.max(code * 1.5 * sc, 0.1), lineW = M.fovImg * sc, spU = I.spacing * sc;
+    // conveyor
+    dyn.add(bx(10.6, 0.5, Z1 - Z0 + 0.4, MAT.rubber, 0, -0.25, (Z0 + Z1) / 2));
+    for (const sx of [-1, 1]) dyn.add(bx(0.28, 0.8, Z1 - Z0 + 1, MAT.alu, sx * 5.55, -0.25, (Z0 + Z1) / 2));
+    for (const z of [Z0 - 0.1, Z1 + 0.1]) { const r = cylY(0.5, 10.6, MAT.anodLight, 0, -0.3, z, 32); r.rotation.z = Math.PI / 2; dyn.add(r); }
+    for (const sx of [-1, 1]) for (const z of [Z0 + 1, Z1 - 1]) dyn.add(bx(0.3, 2, 0.3, MAT.alu, sx * 5.55, -1.45, z));
+    // rows of codes riding the belt
+    const nCodes = Math.max(1, Math.min(24, Math.round(I.fov / (code * 2.2))));
+    const tex = rowTexture(nCodes, Math.min(0.92, code * sc / (rowW / nCodes)), code * sc / rowH);
+    const geo = new THREE.PlaneGeometry(rowW, rowH); geo.rotateX(-Math.PI / 2);
+    const mat = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.75 });
+    const h = [[-rowW / 2, -rowH / 2], [rowW / 2, -rowH / 2], [rowW / 2, rowH / 2], [-rowW / 2, rowH / 2]].map(([a, b]) => V3(a, 0.012, b));
+    const rows = [];
+    for (let i = 0, n = Math.min(48, Math.ceil((Z1 - Z0) / spU) + 2); i < n; i++) {
+      const g = new THREE.Group(), m = new THREE.Mesh(geo, mat); m.position.y = 0.008;
+      const o = lineSeg([h[0], h[1], h[1], h[2], h[2], h[3], h[3], h[0]], 0x9aa5b1, 1);
+      g.add(m, o); dyn.add(g); rows.push({ g, o });
+    }
+    // scan line, view fan, frame window
+    dyn.add(bx(lineW + 0.5, 0.03, 0.06, glow(0x6EF0C2, 2.4), 0, 0.03, 0));
+    const apex = V3(0, HC, 0), e0 = V3(-lineW / 2, 0.03, 0), e1 = V3(lineW / 2, 0.03, 0);
+    dyn.add(quad(apex, e0, e1, e1, soft(0x6EF0C2, 0.09)), lineSeg([apex, e0, apex, e1], 0x6EF0C2, 0.7));
+    const fU = Math.min(I.h * M.lp * sc, Z1 - 0.2);
+    dyn.add(flat(lineW, fU, soft(M.k === 1 ? 0x34d399 : 0xf87171, 0.1), 0, 0.02, fU / 2));
+    dyn.add(lineSeg([V3(-lineW / 2, 0.022, 0), V3(-lineW / 2, 0.022, fU), V3(lineW / 2, 0.022, 0), V3(lineW / 2, 0.022, fU), V3(-lineW / 2, 0.022, fU), V3(lineW / 2, 0.022, fU)], M.k === 1 ? 0x34d399 : 0xf87171, 0.7));
+    // camera on a gantry
+    const c = camDown(dyn, 0.62, 0, HC, 0, true), top = c.position.y;
+    dyn.add(bx(0.4, top + 2.9, 0.4, MAT.alu, 6.5, (top - 2.4) / 2 + 0.25, 0), bx(6.9, 0.36, 0.36, MAT.alu, 3.25, top + 0.2, 0), bx(1.2, 0.7, 1.4, MAT.anodLight, 6.5, -2.2, 0));
+    // line light, tilted at the scan line
+    const lg = new THREE.Group(); lg.position.set(0, 2.5, 2.6); lg.rotation.x = Math.atan2(2.6, 2.5);
+    lg.add(rbx(lineW * 0.95 + 0.6, 0.5, 0.7, 0.08, MAT.anod), bx(lineW * 0.95, 0.04, 0.34, glow(0xdfe9ff, 2.2), 0, -0.27, 0));
+    dyn.add(lg, bx(0.2, 3.2, 0.2, MAT.alu, 5.9, 0.85, 2.6), bx(0.2, 3.2, 0.2, MAT.alu, -5.9, 0.85, 2.6));
+    const a0 = V3(-lineW * 0.47, 2.32, 2.42), a1 = V3(lineW * 0.47, 2.32, 2.42);
+    dyn.add(quad(a0, a1, V3(lineW / 2, 0.03, 0), V3(-lineW / 2, 0.03, 0), soft(0xdfe9ff, 0.05)));
+    // encoder wheel riding on the belt edge
+    const rV = Math.max(0.42, Math.min(1.5, M.circ / (2 * Math.PI) * sc)), wx = 4.55, wz = -5.6;
+    const spin = new THREE.Group(); spin.position.set(wx, rV, wz);
+    const tyre = cylY(rV, 0.36, MAT.rubber, 0, 0, 0, 48); tyre.rotation.z = Math.PI / 2;
+    const hub = cylY(rV * 0.55, 0.42, MAT.alu, 0, 0, 0, 32); hub.rotation.z = Math.PI / 2;
+    spin.add(tyre, hub);
+    for (let k = 0; k < 3; k++) { const sp = bx(0.03, rV * 1.7, 0.1, glow(0xFB923C, 1.4), 0.2, 0, 0); sp.rotation.x = k * Math.PI / 3; spin.add(sp); }
+    const encBody = cylY(0.42, 0.7, MAT.anod, wx + 0.62, rV, wz, 32); encBody.rotation.z = Math.PI / 2;
+    dyn.add(spin, encBody, bx(0.16, 0.16, 1.9, MAT.alu, wx + 0.62, rV + 0.45, wz - 0.9), bx(0.16, rV + 1.3, 0.16, MAT.alu, wx + 0.62, (rV + 0.45) / 2 - 0.35, wz - 1.85));
+    // trigger sensor and its beam
+    const zS = -Math.max(0.5, Math.min(7.6, I.sdist * sc));
+    const led = glow(0xf87171, 0.4);
+    dyn.add(bx(0.34, 0.5, 0.6, MAT.anod, -5.7, 0.55, zS), bx(0.12, 0.12, 0.12, led, -5.52, 0.55, zS), bx(0.2, 1.6, 0.2, MAT.alu, -5.7, -0.3, zS), bx(0.1, 0.5, 0.5, MAT.alu, 5.7, 0.55, zS));
+    dyn.add(lineSeg([V3(-5.5, 0.55, zS), V3(5.6, 0.55, zS)], 0xf87171, 0.55));
+    // labels
+    L.wd.position.set(0, top + 0.9, 0); L.wd.element.textContent = `Working distance ${fmt(Math.round(M.wd))} mm`;
+    L.lr.position.set(0, HC * 0.6, 0); L.lr.element.textContent = `${fmt(Math.round(M.lr))} lines/s`;
+    L.enc.position.set(wx + 0.6, rV * 2 + 0.7, wz); L.enc.element.textContent = `Encoder ${(M.fTick / 1000).toFixed(1)} kHz`;
+    L.sen.position.set(-5.7, 1.4, zS); L.sen.element.textContent = `Trigger, ${fmt(Math.round(M.delayLines))} lines ahead`;
+    L.fr.position.set(lineW / 2 + 1.4, 0.2, fU / 2 + 2.2); L.fr.element.textContent = `Frame ${I.h} lines, ${(M.frameT * 1000).toFixed(1)} ms`;
+    R = { M, rows, spin, rV, sc, rowH, zS, led, fU };
+    if (!framed) { // frame the whole rig once; after that the view is the user's
+      framed = true;
+      const c = V3(0, top / 2 - 0.9, -0.8), dist = Math.hypot(6.5, top / 2 + 1.5, 8) / Math.sin(cam.fov * Math.PI / 360) * 0.6 * Math.max(1, 1.45 / cam.aspect);
+      cam.position.copy(c).add(V3(-0.62, 0.42, -0.74).normalize().multiplyScalar(dist)); ctl.target.copy(c);
+    }
+  }
+
+  S.tick = () => {
+    const Z = window.LZ; if (!Z || !Z.m) return;
+    if (Z.rev !== rev) { build(Z.m); rev = Z.rev; }
+    const { M, rows, spin, rV, sc, rowH, zS, led, fU } = R, sp = M.I.spacing, u = Z.u;
+    const nMin = Math.ceil((u - Z1 / sc) / sp);
+    let beam = false;
+    rows.forEach((r, i) => {
+      const n = nMin + i, z = (u - n * sp) * sc;                         // leading edge, units past the scan line
+      if (z < Z0 + rowH) { r.g.visible = false; return; }
+      r.g.visible = true; r.g.position.z = z - rowH / 2;
+      const cap = ((n % M.k) + M.k) % M.k === 0;
+      r.o.material.color.setHex(z < 0 ? 0x9aa5b1 : cap ? 0x34d399 : 0xf87171);
+      r.o.material.opacity = z >= 0 && z <= fU ? 1 : 0.55;
+      if (z >= zS && z <= zS + rowH) beam = true;
+    });
+    led.emissiveIntensity = beam ? 3.2 : 0.4;
+    spin.rotation.x = -(u * sc) / rV;
+  };
+  return S;
+}
+
+// ═══ 6. A 3D MODEL IN EVERY PAGE HEADER ═══
+// One WebGL stage for the whole site: its host element is moved into the header of the page being opened
+// and the scene inside is swapped. Each builder fills the group and may return a per-frame function.
+const HERO = {
+  m1(g) { // vision cell: camera over a part
+    g.add(rbx(6.4, 0.3, 4.8, 0.08, MAT.anodLight, 0, -0.15, 0), rbx(2.4, 0.5, 1.8, 0.1, MAT.alu, 0, 0.25, 0));
+    const card = flat(1, 1, new THREE.MeshStandardMaterial({ map: codeTexture(), roughness: 0.6 }), 0, 0.51, 0); g.add(card);
+    camDown(g, 0.55, 0, 4.6, 0, true);
+    const f = coneDown(g, V3(0, 4.6, 0), 3.6, 2.7, 0.52, 0xFB923C, 0.1);
+    return t => { f.material.opacity = 0.07 + 0.06 * (0.5 + 0.5 * Math.sin(t * 2.2)); };
+  },
+  m2(g) { // sensor pixels with a defect covering a few of them
+    const N = 11, s = 0.46, base = new THREE.InstancedMesh(new THREE.BoxGeometry(0.4, 0.14, 0.4), MAT.anodLight, N * N - 9), d = new THREE.Object3D();
+    const lit = new THREE.Group(), gm = glow(0x6EF0C2, 1.3); let k = 0;
+    for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+      const x = (i - 5) * s, z = (j - 5) * s;
+      if (Math.abs(i - 5) <= 1 && Math.abs(j - 5) <= 1) lit.add(bx(0.4, 0.14, 0.4, gm, x, 0, z));
+      else { d.position.set(x, 0, z); d.updateMatrix(); base.setMatrixAt(k++, d.matrix); }
+    }
+    const blob = new THREE.Mesh(new THREE.SphereGeometry(0.62, 32, 16), MAT.rubber); blob.scale.y = 0.16; blob.position.y = 0.55;
+    g.add(base, lit, blob);
+    return t => { lit.position.y = 0.1 + 0.07 * Math.sin(t * 2); blob.position.y = 0.62 + 0.07 * Math.sin(t * 2); };
+  },
+  m3(g) { // field of view opening and closing with distance
+    const c = buildCamera({ detail: true }); c.scale.setScalar(0.6); c.rotation.y = Math.PI / 2; c.position.x = -4.6; g.add(c);
+    const x0 = -4.6 + c.userData.front * 0.6, fr = new THREE.Group(); fr.position.x = x0; g.add(fr);
+    const k = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => V3(5, b * 1.5, a * 2)), o = V3(0, 0, 0);
+    fr.add(lineSeg([o, k[0], o, k[1], o, k[2], o, k[3], k[0], k[1], k[1], k[2], k[2], k[3], k[3], k[0]], 0xFB923C, 0.9));
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(4, 3), new THREE.MeshStandardMaterial({ map: gridTexture(4, 3), roughness: 0.8, side: THREE.DoubleSide })); p.rotation.y = -Math.PI / 2; p.position.x = 5; fr.add(p);
+    return t => { fr.scale.setScalar(0.82 + 0.18 * Math.sin(t * 0.9)); };
+  },
+  m18(g) { // telecentric lens: parallel rays, object moves, size stays
+    const ax = m => { m.rotation.z = Math.PI / 2; return m; };
+    g.add(rbx(2, 2, 2, 0.15, MAT.anod, -4.2, 0, 0), ax(cylY(0.85, 1.6, MAT.anodLight, -2.4, 0, 0)));
+    const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.75, 1.6, 48), MAT.anod); cone.rotation.z = Math.PI / 2; cone.position.x = -0.8; g.add(cone);
+    g.add(ax(cylY(1.78, 1.1, MAT.anodLight, 0.55, 0, 0)));
+    const gl = new THREE.Mesh(lensElement(1.6, 0.5, 1, 0.4), MAT.glass); gl.rotation.y = Math.PI / 2; gl.position.x = 1.05; g.add(gl);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.79, 0.03, 8, 64), MAT.coat); ring.rotation.y = Math.PI / 2; ring.position.x = 0.3; g.add(ring);
+    const pts = []; for (let i = -2; i <= 2; i++) for (let j = -1; j <= 1; j++) pts.push(V3(1.2, j * 0.6, i * 0.6), V3(6, j * 0.6, i * 0.6));
+    g.add(lineSeg(pts, 0xFB923C, 0.6));
+    const obj = ax(cylY(1.3, 0.3, MAT.alu, 4, 0, 0)); g.add(obj);
+    return t => { obj.position.x = 4.2 + 1.3 * Math.sin(t * 0.9); };
+  },
+  m15(g) { // image circle growing until it covers the sensor
+    g.add(rbx(4.6, 0.16, 3.8, 0.05, new THREE.MeshStandardMaterial({ color: 0x143326, roughness: 0.6, metalness: 0.2 }), 0, -0.08, 0), rbx(2.9, 0.26, 2.4, 0.06, MAT.anod, 0, 0.13, 0));
+    g.add(flat(1.9, 1.5, new THREE.MeshPhysicalMaterial({ color: 0x1a2030, metalness: 0.9, roughness: 0.15, iridescence: 1, iridescenceIOR: 1.6 }), 0, 0.27, 0));
+    for (const sx of [-1, 1]) for (let i = -4; i <= 4; i++) g.add(bx(0.22, 0.05, 0.12, new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 1, roughness: 0.3 }), sx * 1.9, 0.02, i * 0.36));
+    const mt = glow(0x34d399, 1.8), ring = new THREE.Mesh(new THREE.TorusGeometry(1, 0.03, 8, 96), mt); ring.rotation.x = Math.PI / 2; ring.position.y = 0.55;
+    const disc = new THREE.Mesh(new THREE.CircleGeometry(1, 64), soft(0x34d399, 0.1)); disc.rotation.x = -Math.PI / 2; disc.position.y = 0.54; g.add(ring, disc);
+    return t => {
+      const s = 1.2 + 0.5 * Math.sin(t * 0.9), ok = s >= Math.hypot(0.95, 0.75), c = ok ? 0x34d399 : 0xf87171;
+      ring.scale.set(s, s, 1); disc.scale.set(s, s, 1); mt.color.setHex(c); mt.emissive.setHex(c); disc.material.color.setHex(c);
+    };
+  },
+  m12(g) { // a row of cameras with overlapping fields
+    g.add(bx(9.4, 0.12, 2.6, MAT.rubber, 0, -0.06, 0));
+    let top = 0;
+    [-3, -1, 1, 3].forEach((x, i) => { top = camDown(g, 0.34, x, 3, 0).position.y; coneDown(g, V3(x, 3, 0), 2.3, 1.8, 0.02 + i * 0.002, COAT[i % 3], 0.16); });
+    g.add(bx(8.6, 0.26, 0.26, MAT.alu, 0, top + 0.14, 0));
+  },
+  m5(g) { // a part moving under the camera, with its blur trail
+    g.add(bx(9.5, 0.3, 2.6, MAT.rubber, 0, -0.15, 0)); camDown(g, 0.45, 0, 3.4, 0); coneDown(g, V3(0, 3.4, 0), 2.8, 2.1, 0.02, 0xFB923C, 0.08);
+    const part = rbx(1.1, 0.7, 1.1, 0.1, MAT.alu, 0, 0.35, 0); g.add(part);
+    const ghosts = [0.22, 0.14, 0.08, 0.04].map(o => { const m = rbx(1.1, 0.7, 1.1, 0.1, soft(0x6EF0C2, o), 0, 0.35, 0); g.add(m); return m; });
+    return t => { const x = ((t * 2.4) % 9) - 4.5; part.position.x = x; ghosts.forEach((m, i) => { m.position.x = x - 0.34 * (i + 1); }); };
+  },
+  m7(g) { // ring light moving between high and low angle
+    g.add(cylY(2.7, 0.2, MAT.anodLight, 0, -0.1, 0, 64));
+    g.add(new THREE.Mesh(new THREE.SphereGeometry(0.85, 48, 24), new THREE.MeshStandardMaterial({ color: 0xc9d1da, metalness: 1, roughness: 0.12 })).translateY(0.85));
+    const rg = new THREE.Group(), body = new THREE.Mesh(new THREE.TorusGeometry(1.75, 0.26, 16, 64), MAT.anod), em = new THREE.Mesh(new THREE.TorusGeometry(1.75, 0.1, 8, 64), glow(0xfff4e0, 2.6));
+    body.rotation.x = em.rotation.x = Math.PI / 2; em.position.y = -0.2; rg.add(body, em); g.add(rg);
+    const cone = new THREE.Mesh(new THREE.CylinderGeometry(1.75, 0.5, 1, 48, 1, true), soft(0xfff4e0, 0.07)); g.add(cone);
+    camDown(g, 0.4, 0, 5.2, 0);
+    return t => { const y = 2.3 + 1.1 * Math.sin(t * 0.8); rg.position.y = y; cone.scale.y = y - 0.9; cone.position.y = 0.7 + (y - 0.9) / 2; };
+  },
+  m8(g) { // colour wheel around a filter
+    const ring = new THREE.Group(); g.add(ring);
+    for (let i = 0; i < 12; i++) { const c = new THREE.Color().setHSL(i / 12, 0.75, 0.55), a = i / 12 * Math.PI * 2; const s = new THREE.Mesh(new THREE.SphereGeometry(0.4, 32, 16), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.35, roughness: 0.3 })); s.position.set(Math.cos(a) * 2.4, 0, Math.sin(a) * 2.4); ring.add(s); }
+    const f = cyl(1.15, 0.12, MAT.glass); const rim = new THREE.Mesh(new THREE.TorusGeometry(1.15, 0.08, 12, 64), MAT.alu); g.add(f, rim);
+    return t => { ring.rotation.y = t * 0.35; ring.children.forEach((s, i) => { s.position.y = 0.18 * Math.sin(t * 1.6 + i * 0.52); }); };
+  },
+  m9(g) { // image data flowing down the cable
+    const c = buildCamera({ detail: true }); c.scale.setScalar(0.5); c.rotation.y = -Math.PI / 2; c.position.set(-3.4, 0.2, 0); g.add(c);
+    g.add(rbx(1.6, 2.6, 2.8, 0.1, MAT.anod, 4.2, 0.4, 0)); for (let i = 0; i < 4; i++) g.add(bx(0.03, 0.08, 1.9, glow(0x6EF0C2, 1.8), 3.39, 1.2 - i * 0.45, 0));
+    const curve = new THREE.CatmullRomCurve3([V3(-3.4, 0.2, 0), V3(-2, -0.9, 0.6), V3(0.4, -1.1, -0.5), V3(2.4, -0.3, 0.2), V3(3.4, 0.2, 0)]);
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 64, 0.07, 10), MAT.rubber));
+    const pk = Array.from({ length: 8 }, () => { const m = bx(0.2, 0.2, 0.2, glow(0x7FD3FF, 2.2)); g.add(m); return m; });
+    return t => pk.forEach((m, i) => { m.position.copy(curve.getPointAt((t * 0.28 + i / 8) % 1)); m.rotation.set(t, t * 1.3, 0); });
+  },
+  m10(g) { // disks filling up
+    g.add(cylY(0.3, 3.1, MAT.alu, 0, 1.2, 0, 24), cylY(2.2, 0.2, MAT.anod, 0, -0.3, 0, 64));
+    const rings = [0, 1, 2, 3, 4].map(i => { g.add(cylY(1.9, 0.3, MAT.anodLight, 0, i * 0.58, 0, 64)); const m = glow(0x6EF0C2, 0.1), r = new THREE.Mesh(new THREE.TorusGeometry(1.92, 0.04, 8, 96), m); r.rotation.x = Math.PI / 2; r.position.y = i * 0.58; g.add(r); return m; });
+    return t => { const lv = (t * 0.9) % 7; rings.forEach((m, i) => { m.emissiveIntensity = i < lv ? 2.2 : 0.08; }); };
+  },
+  m11(g) { // sensor formats, smallest on top
+    [[17.3, 13], [12.8, 9.6], [8.8, 6.6], [6.4, 4.8], [4.8, 3.6]].forEach(([w, h], i) => {
+      const W = w * 0.36, H = h * 0.36, y = i * 0.3;
+      g.add(rbx(W, 0.24, H, 0.04, i % 2 ? MAT.anodLight : MAT.anod, 0, y, 0));
+      const k = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => V3(a * W / 2, y + 0.125, b * H / 2));
+      g.add(lineSeg([k[0], k[1], k[1], k[2], k[2], k[3], k[3], k[0]], COAT[i % 3], 0.9));
+    });
+    g.add(flat(1.5, 1.1, new THREE.MeshPhysicalMaterial({ color: 0x1a2030, metalness: 0.9, roughness: 0.15, iridescence: 1, iridescenceIOR: 1.6 }), 0, 1.33, 0));
+  },
+  m17(g) { // ruler with a sliding jaw
+    g.add(rbx(8.4, 0.14, 1.2, 0.04, MAT.alu, 0, 0, 0));
+    const ticks = new THREE.InstancedMesh(new THREE.BoxGeometry(0.03, 0.02, 1), MAT.rubber, 41), d = new THREE.Object3D();
+    for (let i = 0; i <= 40; i++) { const len = i % 10 === 0 ? 0.6 : i % 5 === 0 ? 0.42 : 0.26; d.position.set(-4 + i * 0.2, 0.08, -0.6 + len / 2); d.scale.set(1, 1, len); d.updateMatrix(); ticks.setMatrixAt(i, d.matrix); }
+    g.add(ticks, rbx(0.36, 1.1, 1.7, 0.05, MAT.anod, -4.1, 0.4, 0));
+    const jaw = new THREE.Group(); jaw.add(rbx(0.7, 0.6, 1.7, 0.06, MAT.anod, 0, 0.2, 0), rbx(0.3, 1.1, 1.7, 0.05, MAT.anod, -0.2, 0.4, 0), bx(0.04, 0.05, 1.3, glow(0x6EF0C2, 2), -0.36, 0.08, 0)); g.add(jaw);
+    const part = cylY(0.5, 1, MAT.alu, 0, 0.6, 0, 32); g.add(part);
+    return t => { const w = 1.4 + 1.1 * (0.5 + 0.5 * Math.sin(t * 0.9)); jaw.position.x = -3.72 + w; part.scale.set(w, 1, w); part.position.x = -3.92 + w / 2; };
+  },
+};
+function heroStage() {
+  const host = document.createElement('div'); host.id = 'hero3d'; host.className = 'gl-host hero-host'; host.style.display = 'none';
+  host.title = 'Drag to turn';
+  document.body.appendChild(host);
+  const S = stage(host, { fov: 26 });
+  const { scene, cam, ctl } = S, g = new THREE.Group(); scene.add(g);
+  ctl.enableZoom = false; ctl.enablePan = false; ctl.autoRotate = !REDUCED; ctl.autoRotateSpeed = 1.1;
+  S.renderer.domElement.style.touchAction = 'pan-y'; // a vertical swipe over the model still scrolls the page
+  let fn = null, cur = null;
+  S.tick = t => fn && fn(t);
+  return function show(id) {
+    document.querySelectorAll('.mh.has-hero').forEach(e => e.classList.remove('has-hero'));
+    const mh = document.querySelector('#' + id + ' .mh');
+    if (!HERO[id] || !mh) { host.style.display = 'none'; return; }
+    mh.classList.add('has-hero'); mh.appendChild(host); host.style.display = '';
+    if (cur === id) return; cur = id;
+    disposeTree(g); g.clear(); fn = HERO[id](g) || null; fn && fn(0);
+    const box = new THREE.Box3().setFromObject(g), c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2;
+    const dist = r / Math.sin(cam.fov * Math.PI / 360) * 0.8;
+    cam.position.copy(c).add(V3(-0.6, 0.5, 0.82).normalize().multiplyScalar(dist)); ctl.target.copy(c); cam.near = dist / 100; cam.far = dist * 20; cam.updateProjectionMatrix();
+  };
+}
+
 // ── boot ──
 try {
   const t = document.createElement('canvas').getContext('webgl2');
@@ -3930,7 +4837,10 @@ try {
   rig(document.getElementById('hk_3d'));
   layout(document.getElementById('ml_3d_gl'));
   dofScene(document.getElementById('dof_3d'));
-  window.MV3D = { ok: true, rigUpdate: K => RIG.update(K), layoutUpdate: ML => LAY.update(ML), layoutView: v => LAY.view(v), dofUpdate: p => DOF.update(p) };
+  const heroShow = heroStage(); let lzStage = null;
+  window.MV3D = { ok: true, rigUpdate: K => RIG.update(K), layoutUpdate: ML => LAY.update(ML), layoutView: v => LAY.view(v), dofUpdate: p => DOF.update(p), hero: heroShow,
+    lineRig: () => { if (!lzStage) lzStage = lineRig(document.getElementById('lz_3d')); } };
+  const act = document.querySelector('.main > .module.active'); if (act) { heroShow(act.id); if (act.id === 'm6') MV3D.lineRig(); }
   if (window.__dofP) DOF.update(window.__dofP);
   if (window.__hkK) RIG.update(window.__hkK); else RIG.update(null);
   if (window.mlGet && mlGet()) LAY.update(mlGet());
